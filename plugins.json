@@ -51,12 +51,12 @@
     "fileSize": 13017,
     "status": 0,
     "language": "es-mx",
-    "authors": ["bkrjd"],
+    "authors": ["Anonimo-00"],
     "tvTypes": ["Anime", "AnimeMovie"],
     "version": 2,
     "internalName": "SoloLatino",
-    "description": "SoloLatino nuevo sitio",
-    "url": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/builds/sololatino.cs3",
+    "description": "SoloLatino creditos a el que lo reparo Anonimo-00",
+    "url": "https://raw.githubusercontent.com/Anonimo-00/MiPlugin/builds/SoloLatinoProvider.cs3",
     "name": "SoloLatino"
   },
   {
