@@ -49,14 +49,14 @@
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd",
     "fileSize": 13017,
-    "status": 0,
+    "status": 3,
     "language": "es-mx",
-    "authors": ["Anonimo-00"],
+    "authors": ["bkrjd","anonimo00"],
     "tvTypes": ["Anime", "AnimeMovie"],
     "version": 2,
     "internalName": "SoloLatino",
-    "description": "SoloLatino creditos a el que lo reparo Anonimo-00",
-    "url": "https://raw.githubusercontent.com/Anonimo-00/MiPlugin/builds/SoloLatinoProvider.cs3",
+    "description": "SoloLatino nuevo sitio, gracias anonimo00 por el fix",
+    "url": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/builds/sololatino.cs3",
     "name": "SoloLatino"
   },
   {
