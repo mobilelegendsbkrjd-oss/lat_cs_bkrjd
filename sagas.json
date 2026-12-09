@@ -1,45 +1,89 @@
 [
   {
-  "title": "Harry Potter Universe",
-  "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/harrypotter.jpg",
-  "description": "Saga completa de Harry Potter",
-  "author": "bkrjd",
-  "tags": ["Saga", "Magia"],
-  "movies": [
-    {
-      "name": "Harry Potter 1",
-      "url": "https://sololatino.net/pelicula/harry-potter-1-y-la-piedra-filosofal"
-    },
-    {
-      "name": "Harry Potter 2",
-      "url": "https://sololatino.net/pelicula/harry-potter-2-y-la-camara-secreta"
-    },
-    {
-      "name": "Harry Potter 3",
-      "url": "https://sololatino.net/pelicula/harry-potter-3-y-el-prisionero-de-azkaban"
-    },
-    {
-      "name": "Harry Potter 4",
-      "url": "https://sololatino.net/pelicula/harry-potter-4-y-el-caliz-de-fuego"
-    },
-    {
-      "name": "Harry Potter 5",
-      "url": "https://sololatino.net/pelicula/harry-potter-5-y-la-orden-del-fenix"
-    },
-    {
-      "name": "Harry Potter 6",
-      "url": "https://sololatino.net/pelicula/harry-potter-6-y-el-misterio-del-principe"
-    },
-    {
-      "name": "Harry Potter 7",
-      "url": "https://sololatino.net/pelicula/harry-potter-7-y-las-reliquias-de-la-muerte-1a-parte"
-    },
-    {
-      "name": "Harry Potter 8",
-      "url": "https://sololatino.net/pelicula/harry-potter-7-y-las-reliquias-de-la-muerte-parte-2"
-    }
-  ]
-},
+    "title": "Marvel Cinematic Universe",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/marvelstudios.jpg",
+    "description": "Universo cinematográfico de Marvel",
+    "author": "bkrjd",
+    "tags": ["Saga", "Superhéroes"],
+    "movies": [
+      { "name": "Iron Man", "url": "https://sololatino.net/pelicula/iron-man" },
+      { "name": "The Incredible Hulk", "url": "https://sololatino.net/pelicula/hulk-el-hombre-increible" },
+      { "name": "Iron Man 2", "url": "https://sololatino.net/pelicula/iron-man-2" },
+      { "name": "Thor", "url": "https://sololatino.net/pelicula/thor" },
+      { "name": "Captain America: The First Avenger", "url": "https://sololatino.net/pelicula/capitan-america-el-primer-vengador" },
+      { "name": "The Avengers", "url": "https://sololatino.net/pelicula/avengers" },
+      { "name": "Iron Man 3", "url": "https://sololatino.net/pelicula/iron-man-3" },
+      { "name": "Thor: The Dark World", "url": "https://sololatino.net/pelicula/thor-un-mundo-oscuro" },
+      { "name": "Captain America: The Winter Soldier", "url": "https://sololatino.net/pelicula/capitan-america-el-soldado-de-invierno" },
+      { "name": "Guardians of the Galaxy", "url": "https://sololatino.net/pelicula/guardianes-de-la-galaxia" },
+      { "name": "Avengers: Age of Ultron", "url": "https://sololatino.net/pelicula/avengers-la-era-de-ultron" },
+      { "name": "Ant-Man", "url": "https://sololatino.net/pelicula/el-hombre-hormiga" },
+      { "name": "Captain America: Civil War", "url": "https://sololatino.net/pelicula/capitan-america-civil-war" },
+      { "name": "Doctor Strange", "url": "https://sololatino.net/pelicula/doctor-strange" },
+      { "name": "Guardians of the Galaxy Vol. 2", "url": "https://sololatino.net/pelicula/guardianes-de-la-galaxia-vol-2" },
+      { "name": "Spider-Man: Homecoming", "url": "https://sololatino.net/pelicula/spider-man-de-regreso-a-casa" },
+      { "name": "Thor: Ragnarok", "url": "https://sololatino.net/pelicula/thor-ragnarok" },
+      { "name": "Black Panther", "url": "https://sololatino.net/pelicula/pantera-negra" },
+      { "name": "Avengers: Infinity War", "url": "https://sololatino.net/pelicula/avengers-infinity-war" },
+      { "name": "Ant-Man and the Wasp", "url": "https://sololatino.net/pelicula/ant-man-y-la-avispa" },
+      { "name": "Captain Marvel", "url": "https://sololatino.net/pelicula/capitana-marvel" },
+      { "name": "Avengers: Endgame", "url": "https://sololatino.net/pelicula/avengers-endgame" },
+      { "name": "Spider-Man: Far From Home", "url": "https://sololatino.net/pelicula/spider-man-lejos-de-casa" },
+      { "name": "Black Widow", "url": "https://sololatino.net/pelicula/black-widow" },
+      { "name": "Shang-Chi and the Legend of the Ten Rings", "url": "https://sololatino.net/pelicula/shang-chi-y-la-leyenda-de-los-diez-anillos" },
+      { "name": "Eternals", "url": "https://sololatino.net/pelicula/eternals" },
+      { "name": "Spider-Man: No Way Home", "url": "https://sololatino.net/pelicula/spider-man-no-way-home" },
+      { "name": "Doctor Strange in the Multiverse of Madness", "url": "https://sololatino.net/pelicula/doctor-strange-en-el-multiverso-de-la-locura" },
+      { "name": "Thor: Love and Thunder", "url": "https://sololatino.net/pelicula/thor-amor-y-trueno" },
+      { "name": "Black Panther: Wakanda Forever", "url": "https://sololatino.net/pelicula/pantera-negra-wakanda-por-siempre" },
+      { "name": "Ant-Man and the Wasp: Quantumania", "url": "https://sololatino.net/pelicula/ant-man-and-the-wasp-quantumania" },
+      { "name": "Guardians of the Galaxy Vol. 3", "url": "https://sololatino.net/pelicula/guardianes-de-la-galaxia-volumen-3" },
+      { "name": "The Marvels", "url": "https://sololatino.net/pelicula/the-marvels" },
+	  { "name": "Deadpool & Wolverine", "url": "https://sololatino.net/pelicula/deadpool-wolverine" },
+      { "name": "Captain America: Brave New World", "url": "https://sololatino.net/pelicula/capitan-america-un-nuevo-mundo" },
+      { "name": "Thunderbolts*", "url": "https://sololatino.net/pelicula/thunderbolts" },
+      { "name": "The Fantastic Four: First Steps", "url": "https://sololatino.net/pelicula/los-cuatro-fantasticos-primeros-pasos" },
+      { "name": "Spider-Man: Brand New Day", "url": "https://sololatino.net/pelicula/spider-man-brand-new-day" },
+      { "name": "Avengers: Doomsday", "url": "" }
+    ]
+  },
+  {
+    "title": "Star Wars Saga",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/starwars.jpg",
+    "description": "Saga completa de Star Wars",
+    "author": "bkrjd",
+    "tags": ["Saga", "Ciencia Ficción"],
+    "movies": [
+      { "name": "Star Wars: Episode I - The Phantom Menace", "url": "https://sololatino.net/pelicula/star-wars-episodio-i-la-amenaza-fantasma" },
+      { "name": "Star Wars: Episode II - Attack of the Clones", "url": "https://sololatino.net/pelicula/star-wars-episodio-ii-el-ataque-de-los-clones" },
+      { "name": "Star Wars: Episode III - Revenge of the Sith", "url": "https://sololatino.net/pelicula/star-wars-episodio-iii-la-venganza-de-los-sith" },
+      { "name": "Solo: A Star Wars Story", "url": "https://sololatino.net/pelicula/han-solo-una-historia-de-star-wars" },
+      { "name": "Rogue One: A Star Wars Story", "url": "https://sololatino.net/pelicula/rogue-one-una-historia-de-star-wars" },
+      { "name": "Star Wars: Episode IV - A New Hope", "url": "https://sololatino.net/pelicula/star-wars-episodio-iv-una-nueva-esperanza" },
+      { "name": "Star Wars: Episode V - The Empire Strikes Back", "url": "https://sololatino.net/pelicula/star-wars-episodio-v-el-imperio-contraataca" },
+      { "name": "Star Wars: Episode VI - Return of the Jedi", "url": "https://sololatino.net/pelicula/star-wars-episodio-vi-el-regreso-del-jedi" },
+      { "name": "Star Wars: Episode VII - The Force Awakens", "url": "https://sololatino.net/pelicula/star-wars-episodio-vii-el-despertar-de-la-fuerza" },
+      { "name": "Star Wars: Episode VIII - The Last Jedi", "url": "https://sololatino.net/pelicula/star-wars-episodio-viii-los-ultimos-jedi" },
+      { "name": "Star Wars: Episode IX - The Rise of Skywalker", "url": "https://sololatino.net/pelicula/star-wars-episodio-ix-el-ascenso-de-skywalker" }
+    ]
+  },
+  {
+    "title": "Harry Potter Universe",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/harrypotter.jpg",
+    "description": "Saga completa de Harry Potter",
+    "author": "bkrjd",
+    "tags": ["Saga", "Magia"],
+    "movies": [
+      { "name": "Harry Potter y la piedra filosofal", "url": "https://sololatino.net/pelicula/harry-potter-1-y-la-piedra-filosofal" },
+      { "name": "Harry Potter y la cámara secreta", "url": "https://sololatino.net/pelicula/harry-potter-2-y-la-camara-secreta" },
+      { "name": "Harry Potter y el prisionero de Azkaban", "url": "https://sololatino.net/pelicula/harry-potter-3-y-el-prisionero-de-azkaban" },
+      { "name": "Harry Potter y el cáliz de fuego", "url": "https://sololatino.net/pelicula/harry-potter-4-y-el-caliz-de-fuego" },
+      { "name": "Harry Potter y la Orden del Fénix", "url": "https://sololatino.net/pelicula/harry-potter-5-y-la-orden-del-fenix" },
+      { "name": "Harry Potter y el misterio del príncipe", "url": "https://sololatino.net/pelicula/harry-potter-6-y-el-misterio-del-principe" },
+      { "name": "Harry Potter y las reliquias de la muerte - Parte 1", "url": "https://sololatino.net/pelicula/harry-potter-7-y-las-reliquias-de-la-muerte-1a-parte" },
+      { "name": "Harry Potter y las reliquias de la muerte - Parte 2", "url": "https://sololatino.net/pelicula/harry-potter-7-y-las-reliquias-de-la-muerte-parte-2" }
+    ]
+  },
   {
     "title": "Fast & Furious Collection",
     "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/rapidoyfurioso.jpg",
@@ -47,194 +91,103 @@
     "author": "bkrjd",
     "tags": ["Saga", "Acción"],
     "movies": [
-      {
-        "name": "Rápidos y Furiosos",
-        "url": "https://sololatino.net/pelicula/rapidos-y-furiosos"
-      },
-      {
-        "name": "Más rápido, más furioso",
-        "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-2"
-      },
-      {
-        "name": "Rápido y furioso: Reto Tokio",
-        "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-3-reto-tokio"
-      },
-      {
-        "name": "Rápidos y Furiosos 4",
-        "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-4-aun-mas-rapido"
-      },
-      {
-        "name": "Rápidos y Furiosos 5",
-        "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-5"
-      },
-      {
-        "name": "Rápidos y Furiosos 6",
-        "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-6"
-      },
-      {
-        "name": "Rápidos y Furiosos 7",
-        "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-7"
-      },
-      {
-        "name": "Rápidos y Furiosos 8",
-        "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-8"
-      },
-      {
-        "name": "Hobbs & Shaw",
-        "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-hobbs-shaw"
-      },
-      {
-        "name": "Rápidos y Furiosos 9",
-        "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-9"
-      },
-      {
-        "name": "Rápidos y Furiosos 10",
-        "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-10"
-      }
+      { "name": "Rápidos y Furiosos", "url": "https://sololatino.net/pelicula/rapidos-y-furiosos" },
+      { "name": "Más rápido, más furioso", "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-2" },
+      { "name": "Rápido y furioso: Reto Tokio", "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-3-reto-tokio" },
+      { "name": "Rápidos y Furiosos 4", "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-4-aun-mas-rapido" },
+      { "name": "Rápidos y Furiosos 5", "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-5" },
+      { "name": "Rápidos y Furiosos 6", "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-6" },
+      { "name": "Rápidos y Furiosos 7", "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-7" },
+      { "name": "Rápidos y Furiosos 8", "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-8" },
+      { "name": "Hobbs & Shaw", "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-hobbs-shaw" },
+      { "name": "Rápidos y Furiosos 9", "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-9" },
+      { "name": "Rápidos y Furiosos 10", "url": "https://sololatino.net/pelicula/rapidos-y-furiosos-10" }
     ]
   },
   {
-    "title": "Conjuring Universe",
-    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhagqBrXfiHAYwbbcySx6hPFa5gkl5wdPOcQ&s",
-    "description": "Universo completo de El Conjuro",
+    "title": "The Lord of the Rings & The Hobbit",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/lordofrings.jpg",
+    "description": "Saga de El Señor de los Anillos y El Hobbit",
     "author": "bkrjd",
-    "tags": ["Saga", "Terror"],
+    "tags": ["Saga", "Fantasía"],
     "movies": [
-      {
-        "name": "La Monja",
-        "url": "https://sololatino.net/pelicula/la-monja"
-      },
-      {
-        "name": "Annabelle 2",
-        "url": "https://sololatino.net/pelicula/annabelle-2-la-creacion"
-      },
-      {
-        "name": "La Monja 2",
-        "url": "https://sololatino.net/pelicula/la-monja-2"
-      },
-      {
-        "name": "Annabelle",
-        "url": "https://sololatino.net/pelicula/annabelle"
-      },
-      {
-        "name": "El Conjuro",
-        "url": "https://sololatino.net/pelicula/el-conjuro"
-      },
-      {
-        "name": "Annabelle 3",
-        "url": "https://sololatino.net/pelicula/annabelle-3-vuelve-a-casa"
-      },
-      {
-        "name": "La Maldición de La Llorona",
-        "url": "https://sololatino.net/pelicula/la-llorona"
-      },
-      {
-        "name": "El Conjuro 2",
-        "url": "https://sololatino.net/pelicula/el-conjuro-2"
-      },
-      {
-        "name": "El Conjuro 3",
-        "url": "https://sololatino.net/pelicula/el-conjuro-3-el-diablo-me-obligo-a-hacerlo"
-      },
-      {
-        "name": "El Conjuro 4",
-        "url": "https://sololatino.net/pelicula/el-conjuro-4-los-ultimos-ritos"
-      }
+      { "name": "The Hobbit: An Unexpected Journey", "url": "https://sololatino.net/pelicula/el-hobbit-un-viaje-inesperado" },
+      { "name": "The Hobbit: The Desolation of Smaug", "url": "https://sololatino.net/pelicula/el-hobbit-la-desolacion-de-smaug" },
+      { "name": "The Hobbit: The Battle of the Five Armies", "url": "https://sololatino.net/pelicula/el-hobbit-la-batalla-de-los-cinco-ejercitos" },
+      { "name": "The Lord of the Rings: The Fellowship of the Ring", "url": "https://sololatino.net/pelicula/el-senor-de-los-anillos-la-comunidad-del-anillo" },
+      { "name": "The Lord of the Rings: The Two Towers", "url": "https://sololatino.net/pelicula/el-senor-de-los-anillos-las-dos-torres" },
+      { "name": "The Lord of the Rings: The Return of the King", "url": "https://sololatino.net/pelicula/el-senor-de-los-anillos-el-retorno-del-rey" }
     ]
   },
   {
-    "title": "MonsterVerse",
-    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/monsterverse.jpg",
-    "description": "Saga completa del MonsterVerse",
+    "title": "Jurassic Park Universe",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/jurasicpark.jpg",
+    "description": "Saga completa de Jurassic Park y Jurassic World",
     "author": "bkrjd",
-    "tags": ["Saga", "Monstruos"],
+    "tags": ["Saga", "Dinosaurios"],
     "movies": [
-      {
-        "name": "Godzilla",
-        "url": "https://sololatino.net/pelicula/godzilla"
-      },
-      {
-        "name": "Kong: La Isla Calavera",
-        "url": "https://sololatino.net/pelicula/kong-la-isla-calavera"
-      },
-      {
-        "name": "Godzilla: Rey de los Monstruos",
-        "url": "https://sololatino.net/pelicula/godzilla-ii-el-rey-de-los-monstruos"
-      },
-      {
-        "name": "Godzilla vs Kong",
-        "url": "https://sololatino.net/pelicula/godzilla-vs-kong"
-      },
-      {
-        "name": "Godzilla y Kong: El nuevo imperio",
-        "url": "https://sololatino.net/pelicula/godzilla-y-kong-el-nuevo-imperio"
-      }
+      { "name": "Jurassic Park", "url": "https://sololatino.net/pelicula/jurassic-park" },
+      { "name": "El mundo perdido", "url": "https://sololatino.net/pelicula/jurassic-park-ii-el-mundo-perdido" },
+      { "name": "Jurassic Park 3", "url": "https://sololatino.net/pelicula/jurassic-park-iii" },
+      { "name": "Jurassic World", "url": "https://sololatino.net/pelicula/jurassic-world-mundo-jurasico" },
+      { "name": "Jurassic World: El reino caído", "url": "https://sololatino.net/pelicula/jurassic-world-el-reino-caido" },
+      { "name": "Jurassic World Dominion", "url": "https://sololatino.net/pelicula/jurassic-world-dominion" },
+      { "name": "Jurassic World Renace", "url": "https://sololatino.net/pelicula/jurassic-world-renace" }
     ]
   },
   {
-    "title": "Final Destination Collection",
-    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/destinofinal.jpg",
-    "description": "Saga completa de Destino Final",
+    "title": "DC Extended Universe",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/dcuniverse.jpg",
+    "description": "Universo extendido de DC",
     "author": "bkrjd",
-    "tags": ["Saga", "Terror"],
+    "tags": ["Saga", "Superhéroes"],
     "movies": [
-      {
-        "name": "Destino Final",
-        "url": "https://sololatino.net/pelicula/destino-final"
-      },
-      {
-        "name": "Destino Final 2",
-        "url": "https://sololatino.net/pelicula/destino-final-2"
-      },
-      {
-        "name": "Destino Final 3",
-        "url": "https://sololatino.net/pelicula/destino-final-3"
-      },
-      {
-        "name": "Destino Final 4",
-        "url": "https://sololatino.net/pelicula/destino-final-4"
-      },
-      {
-        "name": "Destino Final 5",
-        "url": "https://sololatino.net/pelicula/destino-final-5"
-      },
-      {
-        "name": "Destino Final 6",
-        "url": "https://sololatino.net/pelicula/destino-final-lazos-de-sangre"
-      }
+      { "name": "Man of Steel", "url": "https://sololatino.net/pelicula/el-hombre-de-acero" },
+      { "name": "Batman v Superman: Dawn of Justice", "url": "https://sololatino.net/pelicula/batman-vs-superman-el-origen-de-la-justicia-extendida" },
+      { "name": "Suicide Squad", "url": "https://sololatino.net/pelicula/escuadron-suicida" },
+      { "name": "Wonder Woman", "url": "https://sololatino.net/pelicula/mujer-maravilla" },
+      { "name": "Justice League", "url": "https://sololatino.net/pelicula/liga-de-la-justicia" },
+      { "name": "Aquaman", "url": "https://sololatino.net/pelicula/aquaman" },
+      { "name": "Shazam!", "url": "https://sololatino.net/pelicula/shazam" },
+      { "name": "Birds of Prey", "url": "https://sololatino.net/pelicula/aves-de-presa" },
+      { "name": "Wonder Woman 1984", "url": "https://sololatino.net/pelicula/mujer-maravilla-1984" },
+      { "name": "Zack Snyder's Justice League", "url": "https://sololatino.net/pelicula/la-liga-de-la-justicia-de-zack-snyder" },
+      { "name": "The Suicide Squad", "url": "https://sololatino.net/pelicula/el-escuadron-suicida" },
+      { "name": "Black Adam", "url": "https://sololatino.net/pelicula/black-adam" },
+      { "name": "Shazam! Fury of the Gods", "url": "https://sololatino.net/pelicula/shazam-la-furia-de-los-dioses" },
+      { "name": "The Flash", "url": "https://sololatino.net/pelicula/the-flash" },
+      { "name": "Blue Beetle", "url": "https://sololatino.net/pelicula/blue-beetle" },
+      { "name": "Aquaman and the Lost Kingdom", "url": "https://sololatino.net/pelicula/aquaman-2-el-reino-perdido" }
     ]
   },
   {
-    "title": "Shrek Universe",
-    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/shrek.jpg",
-    "description": "Saga completa de Shrek",
+    "title": "Transformers Universe",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/transformers.jpg",
+    "description": "Saga completa de Transformers",
     "author": "bkrjd",
-    "tags": ["Saga", "Animación"],
+    "tags": ["Saga", "Robots"],
     "movies": [
-      {
-        "name": "Shrek",
-        "url": "https://sololatino.net/pelicula/shrek"
-      },
-      {
-        "name": "Shrek 2",
-        "url": "https://sololatino.net/pelicula/shrek-2"
-      },
-      {
-        "name": "Shrek Tercero",
-        "url": "https://sololatino.net/pelicula/shrek-tercero"
-      },
-      {
-        "name": "Shrek Para Siempre",
-        "url": "https://sololatino.net/pelicula/shrek-para-siempre"
-      },
-      {
-        "name": "El Gato con Botas",
-        "url": "https://sololatino.net/pelicula/gato-con-botas"
-      },
-      {
-        "name": "El Gato con Botas: El Último Deseo",
-        "url": "https://sololatino.net/pelicula/gato-con-botas-el-ultimo-deseo"
-      }
+      { "name": "Transformers", "url": "https://sololatino.net/pelicula/transformers" },
+      { "name": "Transformers: La venganza de los caídos", "url": "https://sololatino.net/pelicula/transformers-2-la-venganza-de-los-caidos" },
+      { "name": "Transformers: El lado oscuro de la luna", "url": "https://sololatino.net/pelicula/transformers-3-el-lado-oscuro-de-la-luna" },
+      { "name": "Transformers: La era de la extinción", "url": "https://sololatino.net/pelicula/transformers-4-la-era-de-la-extincion" },
+      { "name": "Transformers: El último caballero", "url": "https://sololatino.net/pelicula/transformers-5-el-ultimo-caballero" },
+      { "name": "Bumblebee", "url": "https://sololatino.net/pelicula/bumblebee" },
+      { "name": "Transformers: El despertar de las bestias", "url": "https://sololatino.net/pelicula/transformers-el-despertar-de-las-bestias" }
+    ]
+  },
+  {
+    "title": "Pirates of the Caribbean Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/piratascaribe.jpg",
+    "description": "Saga completa de Piratas del Caribe",
+    "author": "bkrjd",
+    "tags": ["Saga", "Aventura"],
+    "movies": [
+      { "name": "Piratas del Caribe: La maldición de la Perla Negra", "url": "https://sololatino.net/pelicula/piratas-del-caribe-la-maldicion-del-perla-negra" },
+      { "name": "Piratas del Caribe: El cofre de la muerte", "url": "https://sololatino.net/pelicula/piratas-del-caribe-el-cofre-de-la-muerte" },
+      { "name": "Piratas del Caribe: En el fin del mundo", "url": "https://sololatino.net/pelicula/piratas-del-caribe-en-el-fin-del-mundo" },
+      { "name": "Piratas del Caribe: Navegando aguas misteriosas", "url": "https://sololatino.net/pelicula/piratas-del-caribe-navegando-en-aguas-misteriosas" },
+      { "name": "Piratas del Caribe: La venganza de Salazar", "url": "https://sololatino.net/pelicula/piratas-del-caribe-la-venganza-de-salazar" }
     ]
   },
   {
@@ -244,119 +197,169 @@
     "author": "bkrjd",
     "tags": ["Saga", "Acción"],
     "movies": [
-      {
-        "name": "John Wick",
-        "url": "https://sololatino.net/pelicula/john-wick-otro-dia-para-matar"
-      },
-      {
-        "name": "John Wick 2",
-        "url": "https://sololatino.net/pelicula/john-wick-2-un-nuevo-dia-para-matar"
-      },
-      {
-        "name": "John Wick 3",
-        "url": "https://sololatino.net/pelicula/john-wick-3-parabellum"
-      },
-      {
-        "name": "John Wick 4",
-        "url": "https://sololatino.net/pelicula/john-wick-4"
-      }
+      { "name": "John Wick", "url": "https://sololatino.net/pelicula/john-wick-otro-dia-para-matar" },
+      { "name": "John Wick 2", "url": "https://sololatino.net/pelicula/john-wick-2-un-nuevo-dia-para-matar" },
+      { "name": "John Wick 3", "url": "https://sololatino.net/pelicula/john-wick-3-parabellum" },
+      { "name": "John Wick 4", "url": "https://sololatino.net/pelicula/john-wick-4" }
     ]
   },
-
   {
-    "title": "Transformers Universe",
-    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/transformers.jpg",
-    "description": "Saga completa de Transformers",
+    "title": "Mission: Impossible Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/misionimposible.jpg",
+    "description": "Saga completa de Misión Imposible",
     "author": "bkrjd",
-    "tags": ["Saga", "Robots"],
+    "tags": ["Saga", "Acción"],
     "movies": [
-      {
-        "name": "Transformers",
-        "url": "https://sololatino.net/pelicula/transformers"
-      },
-      {
-        "name": "Transformers: La venganza de los caídos",
-        "url": "https://sololatino.net/pelicula/transformers-2-la-venganza-de-los-caidos"
-      },
-      {
-        "name": "Transformers 3",
-        "url": "https://sololatino.net/pelicula/transformers-3-el-lado-oscuro-de-la-luna"
-      },
-      {
-        "name": "Transformers 4",
-        "url": "https://sololatino.net/pelicula/transformers-4-la-era-de-la-extincion"
-      },
-      {
-        "name": "Transformers: El último caballero",
-        "url": "https://sololatino.net/pelicula/transformers-5-el-ultimo-caballero"
-      },
-      {
-        "name": "Bumblebee",
-        "url": "https://sololatino.net/pelicula/bumblebee"
-      },
-      {
-        "name": "Transformers: El despertar de las bestias",
-        "url": "https://sololatino.net/pelicula/transformers-el-despertar-de-las-bestias"
-      }
+      { "name": "Misión: Imposible", "url": "https://sololatino.net/pelicula/mision-imposible" },
+      { "name": "Misión: Imposible 2", "url": "https://sololatino.net/pelicula/mision-imposible-2" },
+      { "name": "Misión: Imposible 3", "url": "https://sololatino.net/pelicula/mision-imposible-3" },
+      { "name": "Misión: Imposible - Protocolo Fantasma", "url": "https://sololatino.net/pelicula/mision-imposible-4-protocolo-fantasma" },
+      { "name": "Misión: Imposible - Nación Secreta", "url": "https://sololatino.net/pelicula/mision-imposible-5-nacion-secreta" },
+      { "name": "Misión: Imposible - Fallout", "url": "https://sololatino.net/pelicula/mision-imposible-6-repercusion" },
+      { "name": "Misión: Imposible - Sentencia Mortal Parte 1", "url": "https://sololatino.net/pelicula/mision-imposible-7" },
+      { "name": "Misión: Imposible - The Final Reckoning", "url": "https://sololatino.net/pelicula/mision-imposible-sentencia-final" }
     ]
   },
-
   {
-    "title": "The Purge Collection",
-    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/thepurge.jpg",
-    "description": "Saga completa de La Purga",
+    "title": "The Matrix Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/matrix.jpg",
+    "description": "Saga completa de Matrix",
+    "author": "bkrjd",
+    "tags": ["Saga", "Ciencia Ficción"],
+    "movies": [
+      { "name": "The Matrix", "url": "https://sololatino.net/pelicula/matrix" },
+      { "name": "The Matrix Reloaded", "url": "" },
+      { "name": "The Matrix Revolutions", "url": "https://sololatino.net/pelicula/matrix-revoluciones" },
+      { "name": "The Matrix Resurrections", "url": "https://sololatino.net/pelicula/matrix-4-resurrecciones" }
+    ]
+  },
+  {
+    "title": "Terminator Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/terminator.jpg",
+    "description": "Saga completa de Terminator",
+    "author": "bkrjd",
+    "tags": ["Saga", "Ciencia Ficción"],
+    "movies": [
+      { "name": "The Terminator", "url": "https://sololatino.net/pelicula/terminator" },
+      { "name": "Terminator 2: Judgment Day", "url": "https://sololatino.net/pelicula/terminator-2-juicio-final" },
+      { "name": "Terminator 3: Rise of the Machines", "url": "https://sololatino.net/pelicula/terminator-3-la-rebelion-de-las-maquinas" },
+      { "name": "Terminator Salvation", "url": "https://sololatino.net/pelicula/terminator-4-salvacion" },
+      { "name": "Terminator Genisys", "url": "https://sololatino.net/pelicula/terminator-5-genesis" },
+      { "name": "Terminator: Dark Fate", "url": "https://sololatino.net/pelicula/terminator-destino-oculto" }
+    ]
+  },
+  {
+    "title": "Alien Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/alien.jpg",
+    "description": "Saga completa de Alien",
+    "author": "bkrjd",
+    "tags": ["Saga", "Terror", "Ciencia Ficción"],
+    "movies": [
+      { "name": "Alien", "url": "https://sololatino.net/pelicula/alien-el-octavo-pasajero" },
+      { "name": "Alien 2", "url": "https://sololatino.net/pelicula/alien-2-el-regreso" },
+      { "name": "Alien 3", "url": "https://sololatino.net/pelicula/alien-3" },
+      { "name": "Alien: Resurrection", "url": "https://sololatino.net/pelicula/alien-4-la-resurreccion" },
+      { "name": "Prometheus", "url": "https://sololatino.net/pelicula/prometheus" },
+      { "name": "Alien: Covenant", "url": "https://sololatino.net/pelicula/alien-covenant" },
+      { "name": "Alien: Romulus", "url": "https://sololatino.net/pelicula/alien-romulus" }
+    ]
+  },
+  {
+    "title": "MonsterVerse",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/monsterverse.jpg",
+    "description": "Saga completa del MonsterVerse",
+    "author": "bkrjd",
+    "tags": ["Saga", "Monstruos"],
+    "movies": [
+      { "name": "Godzilla", "url": "https://sololatino.net/pelicula/godzilla" },
+      { "name": "Kong: La Isla Calavera", "url": "https://sololatino.net/pelicula/kong-la-isla-calavera" },
+      { "name": "Godzilla: Rey de los Monstruos", "url": "https://sololatino.net/pelicula/godzilla-ii-el-rey-de-los-monstruos" },
+      { "name": "Godzilla vs Kong", "url": "https://sololatino.net/pelicula/godzilla-vs-kong" },
+      { "name": "Godzilla y Kong: El nuevo imperio", "url": "https://sololatino.net/pelicula/godzilla-y-kong-el-nuevo-imperio" }
+    ]
+  },
+  {
+    "title": "Conjuring Universe",
+    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhagqBrXfiHAYwbbcySx6hPFa5gkl5wdPOcQ&s",
+    "description": "Universo completo de El Conjuro",
     "author": "bkrjd",
     "tags": ["Saga", "Terror"],
     "movies": [
-      {
-        "name": "La Purga",
-        "url": "https://sololatino.net/pelicula/la-noche-de-la-expiacion"
-      },
-      {
-        "name": "12 horas para sobrevivir",
-        "url": "https://sololatino.net/pelicula/12-horas-para-sobrevivir-2"
-      },
-      {
-        "name": "12 horas para sobrevivir: El año de la elección",
-        "url": "https://sololatino.net/pelicula/12-horas-para-sobrevivir-el-ano-de-la-eleccion"
-      },
-      {
-        "name": "La primera purga",
-        "url": "https://sololatino.net/pelicula/12-horas-para-sobrevivir-el-inicio"
-      },
-      {
-        "name": "La purga por siempre",
-        "url": "https://sololatino.net/pelicula/la-purga-por-siempre"
-      }
+      { "name": "La Monja", "url": "https://sololatino.net/pelicula/la-monja" },
+      { "name": "Annabelle 2: La Creación", "url": "https://sololatino.net/pelicula/annabelle-2-la-creacion" },
+      { "name": "La Monja 2", "url": "https://sololatino.net/pelicula/la-monja-2" },
+      { "name": "Annabelle", "url": "https://sololatino.net/pelicula/annabelle" },
+      { "name": "El Conjuro", "url": "https://sololatino.net/pelicula/el-conjuro" },
+      { "name": "Annabelle 3: Vuelve a Casa", "url": "https://sololatino.net/pelicula/annabelle-3-vuelve-a-casa" },
+      { "name": "La Maldición de La Llorona", "url": "https://sololatino.net/pelicula/la-llorona" },
+      { "name": "El Conjuro 2", "url": "https://sololatino.net/pelicula/el-conjuro-2" },
+      { "name": "El Conjuro 3: El Diablo me obligó a hacerlo", "url": "https://sololatino.net/pelicula/el-conjuro-3-el-diablo-me-obligo-a-hacerlo" },
+      { "name": "El Conjuro 4: Los últimos ritos", "url": "https://sololatino.net/pelicula/el-conjuro-4-los-ultimos-ritos" }
     ]
   },
-
   {
-    "title": "Madagascar Universe",
-    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/madagascar.jpg",
-    "description": "Saga completa de Madagascar",
+    "title": "Saw Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/saw.jpg",
+    "description": "Saga completa de Saw",
+    "author": "bkrjd",
+    "tags": ["Saga", "Terror"],
+    "movies": [
+      { "name": "Saw", "url": "https://sololatino.net/pelicula/el-juego-del-miedo" },
+      { "name": "Saw II", "url": "https://sololatino.net/pelicula/el-juego-del-miedo-2" },
+      { "name": "Saw III", "url": "https://sololatino.net/pelicula/el-juego-del-miedo-3" },
+      { "name": "Saw IV", "url": "https://sololatino.net/pelicula/el-juego-del-miedo-4" },
+      { "name": "Saw V", "url": "https://sololatino.net/pelicula/el-juego-del-miedo-5" },
+      { "name": "Saw VI", "url": "https://sololatino.net/pelicula/el-juego-del-miedo-6" },
+      { "name": "Saw VII", "url": "https://sololatino.net/pelicula/el-juego-del-miedo-7" },
+      { "name": "Jigsaw", "url": "https://sololatino.net/pelicula/jigsaw-el-juego-continua" },
+      { "name": "Spiral", "url": "https://sololatino.net/pelicula/espiral-el-juego-del-miedo-continua" },
+      { "name": "Saw X", "url": "https://sololatino.net/pelicula/saw-x" }
+    ]
+  },
+  {
+    "title": "Shrek Universe",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/shrek.jpg",
+    "description": "Saga completa de Shrek",
     "author": "bkrjd",
     "tags": ["Saga", "Animación"],
     "movies": [
-      {
-        "name": "Madagascar",
-        "url": "https://sololatino.net/pelicula/madagascar"
-      },
-      {
-        "name": "Madagascar 2",
-        "url": "https://sololatino.net/pelicula/madagascar-2-escape-de-africa"
-      },
-      {
-        "name": "Madagascar 3",
-        "url": "https://sololatino.net/pelicula/madagascar-3-los-fugitivos"
-      },
-      {
-        "name": "Los Pingüinos de Madagascar",
-        "url": "https://sololatino.net/pelicula/los-pinguinos-de-madagascar"
-      }
+      { "name": "Shrek", "url": "https://sololatino.net/pelicula/shrek" },
+      { "name": "Shrek 2", "url": "https://sololatino.net/pelicula/shrek-2" },
+      { "name": "Shrek Tercero", "url": "https://sololatino.net/pelicula/shrek-tercero" },
+      { "name": "Shrek Para Siempre", "url": "https://sololatino.net/pelicula/shrek-para-siempre" },
+      { "name": "El Gato con Botas", "url": "https://sololatino.net/pelicula/gato-con-botas" },
+      { "name": "El Gato con Botas: El Último Deseo", "url": "https://sololatino.net/pelicula/gato-con-botas-el-ultimo-deseo" }
     ]
   },
-
+  {
+    "title": "Toy Story Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/toystory.jpg",
+    "description": "Saga completa de Toy Story",
+    "author": "bkrjd",
+    "tags": ["Saga", "Animación"],
+    "movies": [
+      { "name": "Toy Story", "url": "https://sololatino.net/pelicula/toy-story" },
+      { "name": "Toy Story 2", "url": "https://sololatino.net/pelicula/toy-story-2" },
+      { "name": "Toy Story 3", "url": "https://sololatino.net/pelicula/toy-story-3" },
+      { "name": "Toy Story 4", "url": "https://sololatino.net/pelicula/toy-story-4" }
+	  { "name": "Toy Story 5", "url": "https://sololatino.net/pelicula/toy-story-5" }
+    ]
+  },
+  {
+    "title": "Mi Villano Favorito / Minions",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/villano.jpg",
+    "description": "Saga de Mi Villano Favorito y Minions",
+    "author": "bkrjd",
+    "tags": ["Saga", "Animación"],
+    "movies": [
+      { "name": "Despicable Me", "url": "https://sololatino.net/pelicula/mi-villano-favorito" },
+      { "name": "Despicable Me 2", "url": "https://sololatino.net/pelicula/mi-villano-favorito-2" },
+      { "name": "Minions", "url": "https://sololatino.net/pelicula/los-minions" },
+      { "name": "Despicable Me 3", "url": "https://sololatino.net/pelicula/mi-villano-favorito-3" },
+      { "name": "Minions: The Rise of Gru", "url": "https://sololatino.net/pelicula/minions-nace-un-villano" },
+      { "name": "Despicable Me 4", "url": "https://sololatino.net/pelicula/gru-4-mi-villano-favorito" }
+    ]
+  },
   {
     "title": "Kung Fu Panda Collection",
     "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/kungfupanda.jpg",
@@ -364,60 +367,176 @@
     "author": "bkrjd",
     "tags": ["Saga", "Animación"],
     "movies": [
-      {
-        "name": "Kung Fu Panda",
-        "url": "https://sololatino.net/pelicula/kung-fu-panda"
-      },
-      {
-        "name": "Kung Fu Panda 2",
-        "url": "https://sololatino.net/pelicula/kung-fu-panda-2"
-      },
-      {
-        "name": "Kung Fu Panda 3",
-        "url": "https://sololatino.net/pelicula/kung-fu-panda-3"
-      },
-      {
-        "name": "Kung Fu Panda 4",
-        "url": "https://sololatino.net/pelicula/kung-fu-panda-4"
-      }
+      { "name": "Kung Fu Panda", "url": "https://sololatino.net/pelicula/kung-fu-panda" },
+      { "name": "Kung Fu Panda 2", "url": "https://sololatino.net/pelicula/kung-fu-panda-2" },
+      { "name": "Kung Fu Panda 3", "url": "https://sololatino.net/pelicula/kung-fu-panda-3" },
+      { "name": "Kung Fu Panda 4", "url": "https://sololatino.net/pelicula/kung-fu-panda-4" }
     ]
   },
-
   {
-    "title": "Jurassic Park Universe",
-    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/jurasicpark.jpg",
-    "description": "Saga completa de Jurassic Park y Jurassic World",
+    "title": "Cómo Entrenar a tu Dragón",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/dragon.jpg",
+    "description": "Saga completa de Cómo Entrenar a tu Dragón",
     "author": "bkrjd",
-    "tags": ["Saga", "Dinosaurios"],
+    "tags": ["Saga", "Animación"],
     "movies": [
-      {
-        "name": "Jurassic Park",
-        "url": "https://sololatino.net/pelicula/jurassic-park"
-      },
-      {
-        "name": "El mundo perdido",
-        "url": "https://sololatino.net/pelicula/jurassic-park-ii-el-mundo-perdido"
-      },
-      {
-        "name": "Jurassic Park 3",
-        "url": "https://sololatino.net/pelicula/jurassic-park-iii"
-      },
-      {
-        "name": "Jurassic World",
-        "url": "https://sololatino.net/pelicula/jurassic-world-mundo-jurasico"
-      },
-      {
-        "name": "Jurassic World: El reino caído",
-        "url": "https://sololatino.net/pelicula/jurassic-world-el-reino-caido"
-      },
-      {
-        "name": "Jurassic World Dominion",
-        "url": "https://sololatino.net/pelicula/jurassic-world-dominion"
-      },
-      {
-        "name": "Jurassic World Renace",
-        "url": "https://sololatino.net/pelicula/jurassic-world-renace"
-      }
+      { "name": "How to Train Your Dragon", "url": "https://sololatino.net/pelicula/como-entrenar-a-tu-dragon" },
+      { "name": "How to Train Your Dragon 2", "url": "https://sololatino.net/pelicula/como-entrenar-a-tu-dragon-2" },
+      { "name": "How to Train Your Dragon: The Hidden World", "url": "https://sololatino.net/pelicula/como-entrenar-a-tu-dragon-3" },
+	  { "name": "How to Train Your Dragon (LIVE ACTION)", "url": "https://sololatino.net/pelicula/como-entrenar-a-tu-dragon-4" }
+    ]
+  },
+  {
+    "title": "Ice Age Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/hielo.jpg",
+    "description": "Saga completa de La Era de Hielo",
+    "author": "bkrjd",
+    "tags": ["Saga", "Animación"],
+    "movies": [
+      { "name": "Ice Age", "url": "https://sololatino.net/pelicula/la-era-de-hielo" },
+      { "name": "Ice Age: The Meltdown", "url": "https://sololatino.net/pelicula/la-era-de-hielo-2" },
+      { "name": "Ice Age: Dawn of the Dinosaurs", "url": "https://sololatino.net/pelicula/la-era-de-hielo-3" },
+      { "name": "Ice Age: Continental Drift", "url": "https://sololatino.net/pelicula/la-era-de-hielo-4" },
+      { "name": "Ice Age: Collision Course", "url": "https://sololatino.net/pelicula/la-era-de-hielo-5-choque-de-mundos" }
+    ]
+  },
+  {
+    "title": "Madagascar Universe",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/madagascar.jpg",
+    "description": "Saga completa de Madagascar",
+    "author": "bkrjd",
+    "tags": ["Saga", "Animación"],
+    "movies": [
+      { "name": "Madagascar", "url": "https://sololatino.net/pelicula/madagascar" },
+      { "name": "Madagascar 2: Escape de África", "url": "https://sololatino.net/pelicula/madagascar-2-escape-de-africa" },
+      { "name": "Madagascar 3: Los Fugitivos", "url": "https://sololatino.net/pelicula/madagascar-3-los-fugitivos" },
+      { "name": "Los Pingüinos de Madagascar", "url": "https://sololatino.net/pelicula/los-pinguinos-de-madagascar" }
+    ]
+  },
+  {
+    "title": "Final Destination Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/destinofinal.jpg",
+    "description": "Saga completa de Destino Final",
+    "author": "bkrjd",
+    "tags": ["Saga", "Terror"],
+    "movies": [
+      { "name": "Destino Final", "url": "https://sololatino.net/pelicula/destino-final" },
+      { "name": "Destino Final 2", "url": "https://sololatino.net/pelicula/destino-final-2" },
+      { "name": "Destino Final 3", "url": "https://sololatino.net/pelicula/destino-final-3" },
+      { "name": "Destino Final 4", "url": "https://sololatino.net/pelicula/destino-final-4" },
+      { "name": "Destino Final 5", "url": "https://sololatino.net/pelicula/destino-final-5" },
+      { "name": "Destino Final: Lazos de Sangre", "url": "https://sololatino.net/pelicula/destino-final-lazos-de-sangre" }
+    ]
+  },
+  {
+    "title": "The Purge Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/thepurge.jpg",
+    "description": "Saga completa de La Purga",
+    "author": "bkrjd",
+    "tags": ["Saga", "Terror"],
+    "movies": [
+      { "name": "La Purga", "url": "https://sololatino.net/pelicula/la-noche-de-la-expiacion" },
+      { "name": "12 horas para sobrevivir", "url": "https://sololatino.net/pelicula/12-horas-para-sobrevivir-2" },
+      { "name": "12 horas para sobrevivir: El año de la elección", "url": "https://sololatino.net/pelicula/12-horas-para-sobrevivir-el-ano-de-la-eleccion" },
+      { "name": "La primera purga", "url": "https://sololatino.net/pelicula/12-horas-para-sobrevivir-el-inicio" },
+      { "name": "La purga por siempre", "url": "https://sololatino.net/pelicula/la-purga-por-siempre" }
+    ]
+  },
+  {
+    "title": "Insidious Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/insidious.jpg",
+    "description": "Saga completa de Insidious",
+    "author": "bkrjd",
+    "tags": ["Saga", "Terror"],
+    "movies": [
+      { "name": "Insidious", "url": "https://sololatino.net/pelicula/la-noche-del-demonio" },
+      { "name": "Insidious: Chapter 2", "url": "https://sololatino.net/pelicula/la-noche-del-demonio-capitulo-2" },
+      { "name": "Insidious: Chapter 3", "url": "https://sololatino.net/pelicula/la-noche-del-demonio-capitulo-3" },
+      { "name": "Insidious: The Last Key", "url": "https://sololatino.net/pelicula/la-noche-del-demonio-la-ultima-llave" },
+      { "name": "Insidious: The Red Door", "url": "https://sololatino.net/pelicula/insidious-la-puerta-roja" },
+	  { "name": "Insidious: Out of the further", "url": "https://sololatino.net/pelicula/insidious-fuera-del-mas-alla" }
+    ]
+  },
+  {
+    "title": "Back to the Future Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/volverfuturo.jpg",
+    "description": "Saga completa de Volver al Futuro",
+    "author": "bkrjd",
+    "tags": ["Saga", "Ciencia Ficción"],
+    "movies": [
+      { "name": "Back to the Future", "url": "https://sololatino.net/pelicula/volver-al-futuro" },
+      { "name": "Back to the Future Part II", "url": "https://sololatino.net/pelicula/volver-al-futuro-2" },
+      { "name": "Back to the Future Part III", "url": "https://sololatino.net/pelicula/volver-al-futuro-3" }
+    ]
+  },
+  {
+    "title": "Men in Black Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/mib.jpg",
+    "description": "Saga completa de Hombres de Negro",
+    "author": "bkrjd",
+    "tags": ["Saga", "Ciencia Ficción"],
+    "movies": [
+      { "name": "Men in Black", "url": "https://sololatino.net/pelicula/hombres-de-negro" },
+      { "name": "Men in Black II", "url": "https://sololatino.net/pelicula/hombres-de-negro-ii" },
+      { "name": "Men in Black 3", "url": "https://sololatino.net/pelicula/hombres-de-negro-3" },
+      { "name": "Men in Black: International", "url": "https://sololatino.net/pelicula/hombres-de-negro-internacional" }
+    ]
+  },
+  {
+    "title": "X-Men Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/xmen.jpg",
+    "description": "Saga de X-Men",
+    "author": "bkrjd",
+    "tags": ["Saga", "Superhéroes"],
+    "movies": [
+      { "name": "X-Men", "url": "https://sololatino.net/pelicula/x-men" },
+      { "name": "X2", "url": "https://sololatino.net/pelicula/x-men-2" },
+      { "name": "X-Men: The Last Stand", "url": "https://sololatino.net/pelicula/x-men-3-la-batalla-final" },
+      { "name": "X-Men Origins: Wolverine", "url": "https://sololatino.net/pelicula/x-men-origenes-wolverine" },
+      { "name": "X-Men: First Class", "url": "https://sololatino.net/pelicula/x-men-primera-generacion" },
+      { "name": "The Wolverine", "url": "https://sololatino.net/pelicula/wolverine-inmortal" },
+      { "name": "X-Men: Days of Future Past", "url": "https://sololatino.net/pelicula/x-men-dias-del-futuro-pasado" },
+      { "name": "X-Men: Apocalypse", "url": "https://sololatino.net/pelicula/x-men-apocalipsis" },
+      { "name": "Logan", "url": "https://sololatino.net/pelicula/logan-wolverine" },
+      { "name": "Dark Phoenix", "url": "https://sololatino.net/pelicula/x-men-dark-phoenix" },
+      { "name": "The New Mutants", "url": "https://sololatino.net/pelicula/los-nuevos-mutantes" }
+    ]
+  },
+  {
+    "title": "Deadpool Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/deadpool.jpg",
+    "description": "Saga de Deadpool",
+    "author": "bkrjd",
+    "tags": ["Saga", "Superhéroes"],
+    "movies": [
+      { "name": "Deadpool", "url": "https://sololatino.net/pelicula/deadpool" },
+      { "name": "Deadpool 2", "url": "https://sololatino.net/pelicula/deadpool-2" },
+      { "name": "Deadpool & Wolverine", "url": "https://sololatino.net/pelicula/deadpool-wolverine" }
+    ]
+  },
+  {
+    "title": "Hotel Transylvania Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/hotel.jpg",
+    "description": "Saga completa de Hotel Transylvania",
+    "author": "bkrjd",
+    "tags": ["Saga", "Animación"],
+    "movies": [
+      { "name": "Hotel Transylvania", "url": "https://sololatino.net/pelicula/hotel-transylvania" },
+      { "name": "Hotel Transylvania 2", "url": "https://sololatino.net/pelicula/hotel-transylvania-2" },
+      { "name": "Hotel Transylvania 3: Summer Vacation", "url": "https://sololatino.net/pelicula/hotel-transylvania-3-monstruos-de-vacaciones" },
+      { "name": "Hotel Transylvania: Transformania", "url": "https://sololatino.net/pelicula/hotel-transilvania-transformania" }
+    ]
+  },
+  {
+    "title": "The Dark Knight Trilogy",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/batman.jpg",
+    "description": "Trilogía de El Caballero de la Noche",
+    "author": "bkrjd",
+    "tags": ["Saga", "Superhéroes"],
+    "movies": [
+      { "name": "Batman Begins", "url": "https://sololatino.net/pelicula/batman-inicia" },
+      { "name": "The Dark Knight", "url": "https://sololatino.net/pelicula/batman-el-caballero-de-la-noche" },
+      { "name": "The Dark Knight Rises", "url": "https://sololatino.net/pelicula/batman-el-caballero-de-la-noche-asciende" }
     ]
   }
 ]
