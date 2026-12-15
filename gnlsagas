@@ -1,0 +1,848 @@
+[
+  {
+    "title": "Marvel Cinematic Universe",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/marvelstudios.jpg",
+    "description": "Universo cinematográfico de Marvel",
+    "author": "bkrjd",
+    "tags": ["Saga", "Superhéroes"],
+    "movies": [
+      { "name": "Iron Man", "url": "https://ww3.gnulahd.nu/ver/iron-man/" },
+      { "name": "The Incredible Hulk", "url": "https://ww3.gnulahd.nu/ver/el-increible-hulk/" },
+      { "name": "Iron Man 2", "url": "https://ww3.gnulahd.nu/ver/iron-man-2/" },
+      { "name": "Thor", "url": "https://ww3.gnulahd.nu/ver/thor/" },
+      { "name": "Captain America: The First Avenger", "url": "https://ww3.gnulahd.nu/ver/capitan-america-el-primer-vengador/" },
+      { "name": "The Avengers", "url": "https://ww3.gnulahd.nu/ver/los-vengadores/" },
+      { "name": "Iron Man 3", "url": "https://ww3.gnulahd.nu/ver/iron-man-3/" },
+      { "name": "Thor: The Dark World", "url": "https://ww3.gnulahd.nu/ver/thor-el-mundo-oscuro/" },
+      { "name": "Captain America: The Winter Soldier", "url": "https://ww3.gnulahd.nu/ver/capitan-america-el-soldado-de-invierno/" },
+      { "name": "Guardians of the Galaxy", "url": "https://ww3.gnulahd.nu/ver/guardianes-de-la-galaxia/" },
+      { "name": "Avengers: Age of Ultron", "url": "https://ww3.gnulahd.nu/ver/vengadores-la-era-de-ultron/" },
+      { "name": "Ant-Man", "url": "https://ww3.gnulahd.nu/ver/ant-man/" },
+      { "name": "Captain America: Civil War", "url": "https://ww3.gnulahd.nu/ver/capitan-america-civil-war/" },
+      { "name": "Doctor Strange", "url": "https://ww3.gnulahd.nu/ver/doctor-strange/" },
+      { "name": "Guardians of the Galaxy Vol. 2", "url": "https://ww3.gnulahd.nu/ver/guardianes-de-la-galaxia-vol-2/" },
+      { "name": "Spider-Man: Homecoming", "url": "https://ww3.gnulahd.nu/ver/spider-man-homecoming/" },
+      { "name": "Thor: Ragnarok", "url": "https://ww3.gnulahd.nu/ver/thor-ragnarok/" },
+      { "name": "Black Panther", "url": "https://ww3.gnulahd.nu/ver/pantera-negra/" },
+      { "name": "Avengers: Infinity War", "url": "https://ww3.gnulahd.nu/ver/vengadores-infinity-war/" },
+      { "name": "Ant-Man and the Wasp", "url": "https://ww3.gnulahd.nu/ver/ant-man-y-la-avispa/" },
+      { "name": "Captain Marvel", "url": "https://ww3.gnulahd.nu/ver/capitana-marvel/" },
+      { "name": "Avengers: Endgame", "url": "https://ww3.gnulahd.nu/ver/vengadores-endgame/" },
+      { "name": "Spider-Man: Far From Home", "url": "https://ww3.gnulahd.nu/ver/spider-man-lejos-de-casa/" },
+      { "name": "Black Widow", "url": "https://ww3.gnulahd.nu/ver/viuda-negra/" },
+      { "name": "Shang-Chi and the Legend of the Ten Rings", "url": "https://ww3.gnulahd.nu/ver/shang-chi-y-la-leyenda-de-los-diez-anillos/" },
+      { "name": "Eternals", "url": "https://ww3.gnulahd.nu/ver/eternals/" },
+      { "name": "Spider-Man: No Way Home", "url": "https://ww3.gnulahd.nu/ver/spider-man-no-way-home/" },
+      { "name": "Doctor Strange in the Multiverse of Madness", "url": "https://ww3.gnulahd.nu/ver/doctor-strange-en-el-multiverso-de-la-locura/" },
+      { "name": "Thor: Love and Thunder", "url": "https://ww3.gnulahd.nu/ver/thor-love-and-thunder/" },
+      { "name": "Black Panther: Wakanda Forever", "url": "https://ww3.gnulahd.nu/ver/black-panther-wakanda-forever/" },
+      { "name": "Ant-Man and the Wasp: Quantumania", "url": "https://ww3.gnulahd.nu/ver/ant-man-y-la-avispa-quantumania/" },
+      { "name": "Guardians of the Galaxy Vol. 3", "url": "https://ww3.gnulahd.nu/ver/guardianes-de-la-galaxia-volumen-3/" },
+      { "name": "The Marvels", "url": "https://ww3.gnulahd.nu/ver/the-marvels/" },
+      { "name": "Deadpool & Wolverine", "url": "https://ww3.gnulahd.nu/ver/deadpool-wolverine/" },
+      { "name": "Captain America: Brave New World", "url": "https://ww3.gnulahd.nu/ver/capitan-america-brave-new-world/" },
+      { "name": "Thunderbolts*", "url": "https://ww3.gnulahd.nu/ver/thunderbolts/" },
+      { "name": "The Fantastic Four: First Steps", "url": "https://ww3.gnulahd.nu/ver/los-4-fantasticos-primeros-pasos/" },
+      { "name": "Spider-Man: Brand New Day", "url": "https://ww3.gnulahd.nu/ver/spider-man-un-nuevo-dia/" },
+      { "name": "Avengers: Doomsday", "url": "" }
+    ]
+  },
+  {
+    "title": "Star Wars Saga",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/starwars.jpg",
+    "description": "Saga completa de Star Wars",
+    "author": "bkrjd",
+    "tags": ["Saga", "Ciencia Ficción"],
+    "movies": [
+      { "name": "Star Wars: Episode I - The Phantom Menace", "url": "https://ww3.gnulahd.nu/ver/star-wars-episodio-i-la-amenaza-fantasma/" },
+      { "name": "Star Wars: Episode II - Attack of the Clones", "url": "https://ww3.gnulahd.nu/ver/star-wars-episodio-ii-el-ataque-de-los-clones/" },
+      { "name": "Star Wars: Episode III - Revenge of the Sith", "url": "https://ww3.gnulahd.nu/ver/star-wars-episodio-iii-la-venganza-de-los-sith/" },
+      { "name": "Han Solo: A Star Wars Story", "url": "https://ww3.gnulahd.nu/ver/han-solo-una-historia-de-star-wars/" },
+      { "name": "Rogue One: A Star Wars Story", "url": "https://ww3.gnulahd.nu/ver/rogue-one-una-historia-de-star-wars/" },
+      { "name": "Star Wars: Episode IV - A New Hope", "url": "https://ww3.gnulahd.nu/ver/la-guerra-de-las-galaxias/" },
+      { "name": "Star Wars: Episode V - The Empire Strikes Back", "url": "https://ww3.gnulahd.nu/ver/el-imperio-contraataca/" },
+      { "name": "Star Wars: Episode VI - Return of the Jedi", "url": "https://ww3.gnulahd.nu/ver/el-regreso-del-jedi/" },
+      { "name": "Star Wars: Episode VII - The Force Awakens", "url": "https://ww3.gnulahd.nu/ver/star-wars-el-despertar-de-la-fuerza/" },
+      { "name": "Star Wars: Episode VIII - The Last Jedi", "url": "https://ww3.gnulahd.nu/ver/star-wars-los-ultimos-jedi/" },
+      { "name": "Star Wars: Episode IX - The Rise of Skywalker", "url": "https://ww3.gnulahd.nu/ver/star-wars-el-ascenso-de-skywalker/" }
+    ]
+  },
+  {
+    "title": "Harry Potter Universe",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/harrypotter.jpg",
+    "description": "Saga completa de Harry Potter",
+    "author": "bkrjd",
+    "tags": ["Saga", "Magia"],
+    "movies": [
+      { "name": "Harry Potter y la piedra filosofal", "url": "https://ww3.gnulahd.nu/ver/harry-potter-y-la-piedra-filosofal/" },
+      { "name": "Harry Potter y la cámara secreta", "url": "https://ww3.gnulahd.nu/ver/harry-potter-y-la-camara-secreta/" },
+      { "name": "Harry Potter y el prisionero de Azkaban", "url": "https://ww3.gnulahd.nu/ver/harry-potter-y-el-prisionero-de-azkaban/" },
+      { "name": "Harry Potter y el cáliz de fuego", "url": "https://ww3.gnulahd.nu/ver/harry-potter-y-el-caliz-de-fuego/" },
+      { "name": "Harry Potter y la Orden del Fénix", "url": "https://ww3.gnulahd.nu/ver/harry-potter-y-la-orden-del-fenix/" },
+      { "name": "Harry Potter y el misterio del príncipe", "url": "https://ww3.gnulahd.nu/ver/harry-potter-y-el-misterio-del-principe/" },
+      { "name": "Harry Potter y las reliquias de la muerte - Parte 1", "url": "https://ww3.gnulahd.nu/ver/harry-potter-y-las-reliquias-de-la-muerte-1a-parte/" },
+      { "name": "Harry Potter y las reliquias de la muerte - Parte 2", "url": "https://ww3.gnulahd.nu/ver/harry-potter-y-las-reliquias-de-la-muerte-parte-2/" },
+	  { "name": "Animales fantásticos y dónde encontrarlos", "url": "https://ww3.gnulahd.nu/ver/animales-fantasticos-y-donde-encontrarlos/" },
+      { "name": "Animales fantásticos: Los crímenes de Grindelwald", "url": "https://ww3.gnulahd.nu/ver/animales-fantasticos-los-crimenes-de-grindelwald/" },
+      { "name": "Animales fantásticos: Los secretos de Dumbledore", "url": "https://ww3.gnulahd.nu/ver/animales-fantasticos-los-secretos-de-dumbledore/" }
+    ]
+  },
+  
+  {
+    "title": "Fast & Furious Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/rapidoyfurioso.jpg",
+    "description": "Saga completa de Rápidos y Furiosos",
+    "author": "bkrjd",
+    "tags": ["Saga", "Acción"],
+    "movies": [
+      { "name": "Rápidos y Furiosos", "url": "https://ww3.gnulahd.nu/ver/a-todo-gas/" },
+      { "name": "Más rápido, más furioso", "url": "https://ww3.gnulahd.nu/ver/mas-rapido-mas-furioso/" },
+      { "name": "Rápido y furioso: Reto Tokio", "url": "https://ww3.gnulahd.nu/ver/a-todo-gas-tokyo-race/" },
+      { "name": "Rápidos y Furiosos 4", "url": "https://ww3.gnulahd.nu/ver/fast-furious-aun-mas-rapido/" },
+      { "name": "Rápidos y Furiosos 5", "url": "https://ww3.gnulahd.nu/ver/rapidos-y-furiosos-5in-control/" },
+      { "name": "Rápidos y Furiosos 6", "url": "https://ww3.gnulahd.nu/ver/fast-furious-6/" },
+      { "name": "Rápidos y Furiosos 7", "url": "https://ww3.gnulahd.nu/ver/fast-furious-7/" },
+      { "name": "Rápidos y Furiosos 8", "url": "https://ww3.gnulahd.nu/ver/fast-furious-8/" },
+      { "name": "Hobbs & Shaw", "url": "https://ww3.gnulahd.nu/ver/fast-furious-hobbs-shaw/" },
+      { "name": "Rápidos y Furiosos 9", "url": "https://ww3.gnulahd.nu/ver/fast-furious-9/" },
+      { "name": "Rápidos y Furiosos 10", "url": "https://ww3.gnulahd.nu/ver/fast-furious-x/" }
+    ]
+  },
+  {
+    "title": "The Lord of the Rings & The Hobbit",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/lordofrings.jpg",
+    "description": "Saga de El Señor de los Anillos y El Hobbit",
+    "author": "bkrjd",
+    "tags": ["Saga", "Fantasía"],
+    "movies": [
+      { "name": "The Hobbit: An Unexpected Journey", "url": "https://ww3.gnulahd.nu/ver/el-hobbit-un-viaje-inesperado/" },
+      { "name": "The Hobbit: The Desolation of Smaug", "url": "https://ww3.gnulahd.nu/ver/el-hobbit-2-la-desolacion-de-smaug/" },
+      { "name": "The Hobbit: The Battle of the Five Armies", "url": "https://ww3.gnulahd.nu/ver/el-hobbit-3-la-batalla-de-los-cinco-ejercitos/" },
+      { "name": "The Lord of the Rings: The Fellowship of the Ring", "url": "https://ww3.gnulahd.nu/ver/el-senor-de-los-anillos-la-comunidad-del-anillo/" },
+      { "name": "The Lord of the Rings: The Two Towers", "url": "https://ww3.gnulahd.nu/ver/el-senor-de-los-anillos-las-dos-torres/" },
+      { "name": "The Lord of the Rings: The Return of the King", "url": "https://ww3.gnulahd.nu/ver/el-senor-de-los-anillos-el-retorno-del-rey/" }
+    ]
+  },
+  {
+    "title": "Jurassic Park Universe",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/jurasicpark.jpg",
+    "description": "Saga completa de Jurassic Park y Jurassic World",
+    "author": "bkrjd",
+    "tags": ["Saga", "Dinosaurios"],
+    "movies": [
+      { "name": "Jurassic Park", "url": "https://ww3.gnulahd.nu/ver/jurassic-park-parque-jurasico/" },
+      { "name": "El mundo perdido", "url": "https://ww3.gnulahd.nu/ver/el-mundo-perdido-jurassic-park/" },
+      { "name": "Jurassic Park 3", "url": "https://ww3.gnulahd.nu/ver/jurassic-park-iii-parque-jurasico-iii/" },
+      { "name": "Jurassic World", "url": "https://ww3.gnulahd.nu/ver/jurassic-world/" },
+      { "name": "Jurassic World: El reino caído", "url": "https://ww3.gnulahd.nu/ver/jurassic-world-2-el-reino-caido/" },
+      { "name": "Jurassic World Dominion", "url": "https://ww3.gnulahd.nu/ver/jurassic-world-dominion/" },
+      { "name": "Jurassic World Renace", "url": "https://ww3.gnulahd.nu/ver/jurassic-world-el-renacer/" }
+    ]
+  },
+  {
+    "title": "DC Extended Universe",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/dcuniverse.jpg",
+    "description": "Universo extendido de DC",
+    "author": "bkrjd",
+    "tags": ["Saga", "Superhéroes"],
+    "movies": [
+      { "name": "Man of Steel", "url": "https://ww3.gnulahd.nu/ver/el-hombre-de-acero/" },
+      { "name": "Batman v Superman: Dawn of Justice", "url": "https://ww3.gnulahd.nu/ver/batman-vs-superman-el-amanecer-de-la-justicia/" },
+      { "name": "Suicide Squad", "url": "" },
+      { "name": "Wonder Woman", "url": "https://ww3.gnulahd.nu/ver/wonder-woman-linaje/" },
+      { "name": "Justice League", "url": "" },
+      { "name": "Aquaman", "url": "" },
+      { "name": "Shazam!", "url": "https://ww3.gnulahd.nu/ver/shazam/" },
+      { "name": "Birds of Prey", "url": "https://ww3.gnulahd.nu/ver/aves-de-presa-y-la-fantabulosa-emancipacion-de-harley-quinn/" },
+      { "name": "Wonder Woman 1984", "url": "https://ww3.gnulahd.nu/ver/wonder-woman-1984/" },
+      { "name": "Zack Snyder's Justice League", "url": "https://ww3.gnulahd.nu/ver/la-liga-de-la-justicia-de-zack-snyder/" },
+      { "name": "The Suicide Squad", "url": "https://ww3.gnulahd.nu/ver/el-escuadron-suicida/" },
+      { "name": "Black Adam", "url": "https://ww3.gnulahd.nu/ver/black-adam/" },
+      { "name": "Shazam! Fury of the Gods", "url": "https://ww3.gnulahd.nu/ver/shazam-la-furia-de-los-dioses/" },
+      { "name": "The Flash", "url": "https://ww3.gnulahd.nu/ver/flash/" },
+      { "name": "Blue Beetle", "url": "https://ww3.gnulahd.nu/ver/blue-beetle/" },
+      { "name": "Aquaman and the Lost Kingdom", "url": "https://ww3.gnulahd.nu/ver/aquaman-y-el-reino-perdido/" }
+    ]
+  },
+  {
+    "title": "Transformers Universe",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/transformers.jpg",
+    "description": "Saga completa de Transformers",
+    "author": "bkrjd",
+    "tags": ["Saga", "Robots"],
+    "movies": [
+      { "name": "Transformers", "url": "" },
+      { "name": "Transformers: La venganza de los caídos", "url": "" },
+      { "name": "Transformers: El lado oscuro de la luna", "url": "" },
+      { "name": "Transformers: La era de la extinción", "url": "https://ww3.gnulahd.nu/ver/transformers-la-era-de-la-extincion/" },
+      { "name": "Transformers: El último caballero", "url": "https://ww3.gnulahd.nu/ver/transformers-el-ultimo-caballero/" },
+      { "name": "Bumblebee", "url": "https://ww3.gnulahd.nu/ver/bumblebee/" },
+      { "name": "Transformers: El despertar de las bestias", "url": "https://ww3.gnulahd.nu/ver/transformers-el-despertar-de-las-bestias/" }
+    ]
+  },
+  {
+    "title": "Pirates of the Caribbean Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/piratascaribe.jpg",
+    "description": "Saga completa de Piratas del Caribe",
+    "author": "bkrjd",
+    "tags": ["Saga", "Aventura"],
+    "movies": [
+      { "name": "Piratas del Caribe: La maldición de la Perla Negra", "url": "https://ww3.gnulahd.nu/ver/piratas-del-caribe-la-maldicion-del-perla-negra/" },
+      { "name": "Piratas del Caribe: El cofre de la muerte", "url": "https://ww3.gnulahd.nu/ver/piratas-del-caribe-el-cofre-del-hombre-muerto/" },
+      { "name": "Piratas del Caribe: En el fin del mundo", "url": "https://ww3.gnulahd.nu/ver/piratas-del-caribe-en-el-fin-del-mundo/" },
+      { "name": "Piratas del Caribe: Navegando aguas misteriosas", "url": "https://ww3.gnulahd.nu/ver/piratas-del-caribe-en-mareas-misteriosas/" },
+      { "name": "Piratas del Caribe: La venganza de Salazar", "url": "https://ww3.gnulahd.nu/ver/piratas-del-caribe-la-venganza-de-salazar/" }
+    ]
+  },
+  {
+    "title": "John Wick Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/johnwick.jpg",
+    "description": "Saga completa de John Wick",
+    "author": "bkrjd",
+    "tags": ["Saga", "Acción"],
+    "movies": [
+      { "name": "John Wick", "url": "https://ww3.gnulahd.nu/ver/john-wick-pacto-de-sangre/" },
+      { "name": "John Wick 2", "url": "https://ww3.gnulahd.nu/ver/john-wick-otro-dia-para-matar/" },
+      { "name": "John Wick 3", "url": "https://ww3.gnulahd.nu/ver/john-wick-capitulo-3-parabellum/" },
+      { "name": "John Wick 4", "url": "https://ww3.gnulahd.nu/ver/john-wick-4/" }
+    ]
+  },
+  {
+    "title": "Mission: Impossible Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/misionimposible.jpg",
+    "description": "Saga completa de Misión Imposible",
+    "author": "bkrjd",
+    "tags": ["Saga", "Acción"],
+    "movies": [
+      { "name": "Misión: Imposible", "url": "" },
+      { "name": "Misión: Imposible 2", "url": "https://ww3.gnulahd.nu/ver/mision-imposible-2/" },
+      { "name": "Misión: Imposible 3", "url": "https://ww3.gnulahd.nu/ver/mision-imposible-3/" },
+      { "name": "Misión: Imposible - Protocolo Fantasma", "url": "https://ww3.gnulahd.nu/ver/mision-imposible-protocolo-fantasma/" },
+      { "name": "Misión: Imposible - Nación Secreta", "url": "https://ww3.gnulahd.nu/ver/mision-imposible-nacion-secreta/" },
+      { "name": "Misión: Imposible - Fallout", "url": "https://ww3.gnulahd.nu/ver/mision-imposible-fallout/" },
+      { "name": "Misión: Imposible - Sentencia Mortal Parte 1", "url": "" },
+      { "name": "Misión: Imposible - The Final Reckoning", "url": "https://ww3.gnulahd.nu/ver/mision-imposible-sentencia-final/" }
+    ]
+  },
+  {
+    "title": "The Matrix Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/matrix.jpg",
+    "description": "Saga completa de Matrix",
+    "author": "bkrjd",
+    "tags": ["Saga", "Ciencia Ficción"],
+    "movies": [
+      { "name": "The Matrix", "url": "https://ww3.gnulahd.nu/ver/matrix/" },
+      { "name": "The Matrix Reloaded", "url": "https://ww3.gnulahd.nu/ver/matrix-reloaded/" },
+      { "name": "The Matrix Revolutions", "url": "https://ww3.gnulahd.nu/ver/matrix-revolutions/" },
+      { "name": "The Matrix Resurrections", "url": "https://ww3.gnulahd.nu/ver/matrix-resurrections/" }
+    ]
+  },
+  {
+    "title": "Terminator Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/terminator.jpg",
+    "description": "Saga completa de Terminator",
+    "author": "bkrjd",
+    "tags": ["Saga", "Ciencia Ficción"],
+    "movies": [
+      { "name": "The Terminator", "url": "https://ww3.gnulahd.nu/ver/terminator/" },
+      { "name": "Terminator 2: Judgment Day", "url": "https://ww3.gnulahd.nu/ver/terminator-2-el-juicio-final/" },
+      { "name": "Terminator 3: Rise of the Machines", "url": "https://ww3.gnulahd.nu/ver/terminator-3-la-rebelion-de-las-maquinas/" },
+      { "name": "Terminator Salvation", "url": "https://ww3.gnulahd.nu/ver/terminator-salvation/" },
+      { "name": "Terminator Genisys", "url": "https://ww3.gnulahd.nu/ver/terminator-genesis/" },
+      { "name": "Terminator: Dark Fate", "url": "https://ww3.gnulahd.nu/ver/terminator-destino-oscuro/" }
+    ]
+  },
+  {
+    "title": "Alien Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/alien.jpg",
+    "description": "Saga completa de Alien",
+    "author": "bkrjd",
+    "tags": ["Saga", "Terror", "Ciencia Ficción"],
+    "movies": [
+      { "name": "Alien", "url": "https://ww3.gnulahd.nu/ver/alien-el-octavo-pasajero/" },
+      { "name": "Alien 2", "url": "https://ww3.gnulahd.nu/ver/aliens-el-regreso/" },
+      { "name": "Alien 3", "url": "https://ww3.gnulahd.nu/ver/alien%c2%b3/" },
+      { "name": "Alien: Resurrection", "url": "https://ww3.gnulahd.nu/ver/alien-la-resurreccion/" },
+      { "name": "Prometheus", "url": "https://ww3.gnulahd.nu/ver/prometeo/" },
+      { "name": "Alien: Covenant", "url": "https://ww3.gnulahd.nu/ver/alien-covenant/" },
+      { "name": "Alien: Romulus", "url": "https://ww3.gnulahd.nu/ver/alien-romulus/" }
+    ]
+  },
+  {
+    "title": "MonsterVerse",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/monsterverse.jpg",
+    "description": "Saga completa del MonsterVerse",
+    "author": "bkrjd",
+    "tags": ["Saga", "Monstruos"],
+    "movies": [
+      { "name": "Godzilla", "url": "https://ww3.gnulahd.nu/ver/godzilla-2014/" },
+      { "name": "Kong: La Isla Calavera", "url": "https://ww3.gnulahd.nu/ver/kong-la-isla-calavera/" },
+      { "name": "Godzilla: Rey de los Monstruos", "url": "https://ww3.gnulahd.nu/ver/godzilla-rey-de-los-monstruos/" },
+      { "name": "Godzilla vs Kong", "url": "https://ww3.gnulahd.nu/ver/godzilla-vs-kong/" },
+      { "name": "Godzilla y Kong: El nuevo imperio", "url": "https://ww3.gnulahd.nu/ver/godzilla-y-kong-el-nuevo-imperio/" }
+    ]
+  },
+  {
+    "title": "Conjuring Universe",
+    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhagqBrXfiHAYwbbcySx6hPFa5gkl5wdPOcQ&s",
+    "description": "Universo completo de El Conjuro",
+    "author": "bkrjd",
+    "tags": ["Saga", "Terror"],
+    "movies": [
+      { "name": "La Monja", "url": "https://ww3.gnulahd.nu/ver/la-monja/" },
+      { "name": "Annabelle 2: La Creación", "url": "https://ww3.gnulahd.nu/ver/annabelle-2-la-creacion/" },
+      { "name": "La Monja 2", "url": "https://ww3.gnulahd.nu/ver/la-monja-ii/" },
+      { "name": "Annabelle", "url": "https://ww3.gnulahd.nu/ver/annabelle/" },
+      { "name": "El Conjuro", "url": "https://ww3.gnulahd.nu/ver/el-conjuro/" },
+      { "name": "Annabelle 3: Vuelve a Casa", "url": "https://ww3.gnulahd.nu/ver/annabelle-3-viene-a-casa/" },
+      { "name": "La Maldición de La Llorona", "url": "https://ww3.gnulahd.nu/ver/la-maldicion-de-la-llorona/" },
+      { "name": "El Conjuro 2", "url": "https://ww3.gnulahd.nu/ver/el-conjuro-2/" },
+      { "name": "El Conjuro 3: El Diablo me obligó a hacerlo", "url": "https://ww3.gnulahd.nu/ver/el-conjuro-3-el-diablo-me-obligo-a-hacerlo/" },
+      { "name": "El Conjuro 4: Los últimos ritos", "url": "https://ww3.gnulahd.nu/ver/el-conjuro-4-ultimos-ritos/" }
+    ]
+  },
+  {
+    "title": "Saw Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/saw.jpg",
+    "description": "Saga completa de Saw",
+    "author": "bkrjd",
+    "tags": ["Saga", "Terror"],
+    "movies": [
+      { "name": "Saw", "url": "https://ww3.gnulahd.nu/ver/el-juego-del-miedo/" },
+      { "name": "Saw II", "url": "https://ww3.gnulahd.nu/ver/el-juego-del-miedo-2/" },
+      { "name": "Saw III", "url": "https://ww3.gnulahd.nu/ver/el-juego-del-miedo-3/" },
+      { "name": "Saw IV", "url": "https://ww3.gnulahd.nu/ver/el-juego-del-miedo-4/" },
+      { "name": "Saw V", "url": "https://ww3.gnulahd.nu/ver/el-juego-del-miedo-5/" },
+      { "name": "Saw VI", "url": "https://ww3.gnulahd.nu/ver/el-juego-del-miedo-6/" },
+      { "name": "Saw VII", "url": "https://ww3.gnulahd.nu/ver/el-juego-del-miedo-7/" },
+      { "name": "Jigsaw", "url": "https://ww3.gnulahd.nu/ver/jigsaw-el-juego-continua/" },
+      { "name": "Spiral", "url": "https://ww3.gnulahd.nu/ver/espiral-el-juego-del-miedo-continua/" },
+      { "name": "Saw X", "url": "https://ww3.gnulahd.nu/ver/saw-x-el-juego-del-miedo/" }
+    ]
+  },
+  {
+    "title": "Shrek Universe",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/shrek.jpg",
+    "description": "Saga completa de Shrek",
+    "author": "bkrjd",
+    "tags": ["Saga", "Animación"],
+    "movies": [
+      { "name": "Shrek", "url": "https://ww3.gnulahd.nu/ver/shrek/" },
+      { "name": "Shrek 2", "url": "https://ww3.gnulahd.nu/ver/shrek-2/" },
+      { "name": "Shrek Tercero", "url": "https://ww3.gnulahd.nu/ver/shrek-tercero/" },
+      { "name": "Shrek Para Siempre", "url": "https://ww3.gnulahd.nu/ver/shrek-felices-para-siempre/" },
+      { "name": "El Gato con Botas", "url": "https://ww3.gnulahd.nu/ver/gato-con-botas/" },
+      { "name": "El Gato con Botas: El Último Deseo", "url": "https://ww3.gnulahd.nu/ver/el-gato-con-botas-el-ultimo-deseo/" }
+    ]
+  },
+  {
+    "title": "Toy Story Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/toystory.jpg",
+    "description": "Saga completa de Toy Story",
+    "author": "bkrjd",
+    "tags": ["Saga", "Animación"],
+    "movies": [
+      { "name": "Toy Story", "url": "https://ww3.gnulahd.nu/ver/toy-story/" },
+      { "name": "Toy Story 2", "url": "https://ww3.gnulahd.nu/ver/toy-story-2/" },
+      { "name": "Toy Story 3", "url": "https://ww3.gnulahd.nu/ver/toy-story-3/" },
+      { "name": "Toy Story 4", "url": "https://ww3.gnulahd.nu/ver/toy-story-4/" },
+      { "name": "Toy Story 5", "url": "https://ww3.gnulahd.nu/ver/toy-story-5/" }
+    ]
+  },
+  {
+    "title": "Mi Villano Favorito / Minions",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/villano.jpg",
+    "description": "Saga de Mi Villano Favorito y Minions",
+    "author": "bkrjd",
+    "tags": ["Saga", "Animación"],
+    "movies": [
+      { "name": "Despicable Me", "url": "https://ww3.gnulahd.nu/ver/mi-villano-favorito/" },
+      { "name": "Despicable Me 2", "url": "https://ww3.gnulahd.nu/ver/mi-villano-favorito-2/" },
+      { "name": "Minions", "url": "https://ww3.gnulahd.nu/ver/los-minions/" },
+      { "name": "Despicable Me 3", "url": "https://ww3.gnulahd.nu/ver/mi-villano-favorito-3/" },
+      { "name": "Minions: The Rise of Gru", "url": "https://ww3.gnulahd.nu/ver/minions-el-origen-de-gru/" },
+      { "name": "Despicable Me 4", "url": "https://ww3.gnulahd.nu/ver/gru-4-mi-villano-favorito/" }
+    ]
+  },
+  {
+    "title": "Kung Fu Panda Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/kungfupanda.jpg",
+    "description": "Saga completa de Kung Fu Panda",
+    "author": "bkrjd",
+    "tags": ["Saga", "Animación"],
+    "movies": [
+      { "name": "Kung Fu Panda", "url": "" },
+      { "name": "Kung Fu Panda 2", "url": "https://ww3.gnulahd.nu/ver/kung-fu-panda-2/" },
+      { "name": "Kung Fu Panda 3", "url": "https://ww3.gnulahd.nu/ver/kung-fu-panda-3/" },
+      { "name": "Kung Fu Panda 4", "url": "https://ww3.gnulahd.nu/ver/kung-fu-panda-4/" }
+    ]
+  },
+  {
+    "title": "Cómo Entrenar a tu Dragón",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/dragon.jpg",
+    "description": "Saga completa de Cómo Entrenar a tu Dragón",
+    "author": "bkrjd",
+    "tags": ["Saga", "Animación"],
+    "movies": [
+      { "name": "How to Train Your Dragon", "url": "https://ww3.gnulahd.nu/ver/como-entrenar-a-tu-dragon-2010/" },
+      { "name": "How to Train Your Dragon 2", "url": "https://ww3.gnulahd.nu/ver/como-entrenar-a-tu-dragon-2/" },
+      { "name": "How to Train Your Dragon: The Hidden World", "url": "https://ww3.gnulahd.nu/ver/como-entrenar-a-tu-dragon-3/" },
+      { "name": "How to Train Your Dragon (LIVE ACTION)", "url": "https://ww3.gnulahd.nu/ver/como-entrenar-a-tu-dragon/" }
+    ]
+  },
+  {
+    "title": "Ice Age Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/hielo.jpg",
+    "description": "Saga completa de La Era de Hielo",
+    "author": "bkrjd",
+    "tags": ["Saga", "Animación"],
+    "movies": [
+      { "name": "Ice Age", "url": "https://ww3.gnulahd.nu/ver/la-era-de-hielo/" },
+      { "name": "Ice Age: The Meltdown", "url": "https://ww3.gnulahd.nu/ver/la-era-de-hielo-2/" },
+      { "name": "Ice Age: Dawn of the Dinosaurs", "url": "https://ww3.gnulahd.nu/ver/la-era-de-hielo-3/" },
+      { "name": "Ice Age: Continental Drift", "url": "https://ww3.gnulahd.nu/ver/la-era-de-hielo-4/" },
+      { "name": "Ice Age: Collision Course", "url": "https://ww3.gnulahd.nu/ver/la-era-de-hielo-choque-de-mundos/" }
+    ]
+  },
+  {
+    "title": "Madagascar Universe",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/madagascar.jpg",
+    "description": "Saga completa de Madagascar",
+    "author": "bkrjd",
+    "tags": ["Saga", "Animación"],
+    "movies": [
+      { "name": "Madagascar", "url": "https://ww3.gnulahd.nu/ver/madagascar/" },
+      { "name": "Madagascar 2: Escape de África", "url": "https://ww3.gnulahd.nu/ver/madagascar-2-escape-de-africa/" },
+      { "name": "Madagascar 3: Los Fugitivos", "url": "https://ww3.gnulahd.nu/ver/madagascar-3-los-fugitivos/" },
+      { "name": "Los Pingüinos de Madagascar", "url": "https://ww3.gnulahd.nu/ver/los-pinguinos-de-madagascar-2014/" }
+    ]
+  },
+  {
+    "title": "Final Destination Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/destinofinal.jpg",
+    "description": "Saga completa de Destino Final",
+    "author": "bkrjd",
+    "tags": ["Saga", "Terror"],
+    "movies": [
+      { "name": "Destino Final", "url": "https://ww3.gnulahd.nu/ver/destino-final/" },
+      { "name": "Destino Final 2", "url": "https://ww3.gnulahd.nu/ver/destino-final-2/" },
+      { "name": "Destino Final 3", "url": "" },
+      { "name": "Destino Final 4", "url": "https://ww3.gnulahd.nu/ver/destino-final-4/" },
+      { "name": "Destino Final 5", "url": "https://ww3.gnulahd.nu/ver/destino-final-5/" },
+      { "name": "Destino Final: Lazos de Sangre", "url": "https://ww3.gnulahd.nu/ver/destino-final-lazos-de-sangre/" }
+    ]
+  },
+  {
+    "title": "The Purge Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/thepurge.jpg",
+    "description": "Saga completa de La Purga",
+    "author": "bkrjd",
+    "tags": ["Saga", "Terror"],
+    "movies": [
+      { "name": "La Purga", "url": "https://ww3.gnulahd.nu/ver/the-purge-la-noche-de-las-bestias/" },
+      { "name": "12 horas para sobrevivir", "url": "https://ww3.gnulahd.nu/ver/anarchy-la-noche-de-las-bestias/" },
+      { "name": "12 horas para sobrevivir: El año de la elección", "url": "https://ww3.gnulahd.nu/ver/election-la-noche-de-las-bestias/" },
+      { "name": "La primera purga", "url": "https://ww3.gnulahd.nu/ver/la-primera-purga-la-noche-de-las-bestias/" },
+      { "name": "La purga por siempre", "url": "https://ww3.gnulahd.nu/ver/la-purga-infinita/" }
+    ]
+  },
+  {
+    "title": "Insidious Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/insidious.jpg",
+    "description": "Saga completa de Insidious",
+    "author": "bkrjd",
+    "tags": ["Saga", "Terror"],
+    "movies": [
+      { "name": "Insidious", "url": "https://ww3.gnulahd.nu/ver/insidious/" },
+      { "name": "Insidious: Chapter 2", "url": "https://ww3.gnulahd.nu/ver/insidious-capitulo-2/" },
+      { "name": "Insidious: Chapter 3", "url": "https://ww3.gnulahd.nu/ver/insidious-capitulo-3/" },
+      { "name": "Insidious: The Last Key", "url": "https://ww3.gnulahd.nu/ver/insidious-la-ultima-llave/" },
+      { "name": "Insidious: The Red Door", "url": "https://ww3.gnulahd.nu/ver/insidious-la-puerta-roja/" },
+      { "name": "Insidious: Out of the further", "url": "https://ww3.gnulahd.nu/ver/la-noche-del-demonio-estan-entre-nosotros/" }
+    ]
+  },
+  {
+    "title": "Back to the Future Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/volverfuturo.jpg",
+    "description": "Saga completa de Volver al Futuro",
+    "author": "bkrjd",
+    "tags": ["Saga", "Ciencia Ficción"],
+    "movies": [
+      { "name": "Back to the Future", "url": "https://ww3.gnulahd.nu/ver/volver-al-futuro/" },
+      { "name": "Back to the Future Part II", "url": "https://ww3.gnulahd.nu/ver/regreso-al-futuro-ii/" },
+      { "name": "Back to the Future Part III", "url": "https://ww3.gnulahd.nu/ver/regreso-al-futuro-iii/" }
+    ]
+  },
+  {
+    "title": "Men in Black Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/mib.jpg",
+    "description": "Saga completa de Hombres de Negro",
+    "author": "bkrjd",
+    "tags": ["Saga", "Ciencia Ficción"],
+    "movies": [
+      { "name": "Men in Black", "url": "https://ww3.gnulahd.nu/ver/men-in-black-hombres-de-negro/" },
+      { "name": "Men in Black II", "url": "https://ww3.gnulahd.nu/ver/hombres-de-negro-ii/" },
+      { "name": "Men in Black 3", "url": "https://ww3.gnulahd.nu/ver/men-in-black-3/" },
+      { "name": "Men in Black: International", "url": "https://ww3.gnulahd.nu/ver/men-in-black-international/" }
+    ]
+  },
+  {
+    "title": "X-Men Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/xmen.jpg",
+    "description": "Saga de X-Men",
+    "author": "bkrjd",
+    "tags": ["Saga", "Superhéroes"],
+    "movies": [
+      { "name": "X-Men", "url": "https://ww3.gnulahd.nu/ver/x-men-2000/" },
+      { "name": "X2", "url": "https://ww3.gnulahd.nu/ver/x-men-2/" },
+      { "name": "X-Men: The Last Stand", "url": "https://ww3.gnulahd.nu/ver/x-men-la-decision-final/" },
+      { "name": "X-Men Origins: Wolverine", "url": "https://ww3.gnulahd.nu/ver/x-men-origenes-lobezno/" },
+      { "name": "X-Men: First Class", "url": "https://ww3.gnulahd.nu/ver/x-men-primera-generacion/" },
+      { "name": "The Wolverine", "url": "https://ww3.gnulahd.nu/ver/lobezno-inmortal/" },
+      { "name": "X-Men: Days of Future Past", "url": "https://ww3.gnulahd.nu/ver/x-men-dias-del-futuro-pasado/" },
+      { "name": "X-Men: Apocalypse", "url": "https://ww3.gnulahd.nu/ver/x-men-apocalipsis/" },
+      { "name": "Logan", "url": "https://ww3.gnulahd.nu/ver/logan/" },
+      { "name": "Dark Phoenix", "url": "https://ww3.gnulahd.nu/ver/x-men-fenix-oscura/" },
+      { "name": "The New Mutants", "url": "https://ww3.gnulahd.nu/ver/los-nuevos-mutantes/" }
+    ]
+  },
+  {
+    "title": "Deadpool Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/deadpool.jpg",
+    "description": "Saga de Deadpool",
+    "author": "bkrjd",
+    "tags": ["Saga", "Superhéroes"],
+    "movies": [
+      { "name": "Deadpool", "url": "https://ww3.gnulahd.nu/ver/deadpool/" },
+      { "name": "Deadpool 2", "url": "https://ww3.gnulahd.nu/ver/deadpool-2/" },
+      { "name": "Deadpool & Wolverine", "url": "https://ww3.gnulahd.nu/ver/deadpool-wolverine/" }
+    ]
+  },
+  {
+    "title": "Hotel Transylvania Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/hotel.jpg",
+    "description": "Saga completa de Hotel Transylvania",
+    "author": "bkrjd",
+    "tags": ["Saga", "Animación"],
+    "movies": [
+      { "name": "Hotel Transylvania", "url": "https://ww3.gnulahd.nu/ver/hotel-transilvania/" },
+      { "name": "Hotel Transylvania 2", "url": "https://ww3.gnulahd.nu/ver/hotel-transilvania-2/" },
+      { "name": "Hotel Transylvania 3: Summer Vacation", "url": "https://ww3.gnulahd.nu/ver/hotel-transilvania-3-unas-vacaciones-monstruosas/" },
+      { "name": "Hotel Transylvania: Transformania", "url": "https://ww3.gnulahd.nu/ver/hotel-transilvania-transformania/" }
+    ]
+  },
+  {
+    "title": "The Dark Knight Trilogy",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/batman.jpg",
+    "description": "Trilogía de El Caballero de la Noche",
+    "author": "bkrjd",
+    "tags": ["Saga", "Superhéroes"],
+    "movies": [
+      { "name": "Batman Begins", "url": "https://ww3.gnulahd.nu/ver/batman-begins/" },
+      { "name": "The Dark Knight", "url": "https://ww3.gnulahd.nu/ver/el-caballero-oscuro/" },
+      { "name": "The Dark Knight Rises", "url": "https://ww3.gnulahd.nu/ver/el-caballero-oscuro-la-leyenda-renace/" }
+    ]
+  },
+  {
+    "title": "Indiana Jones Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/indiana.jpg",
+    "description": "Saga completa de Indiana Jones",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Aventura"
+    ],
+    "movies": [
+      { "name": "Indiana Jones y los cazadores del arca perdida", "url": "https://ww3.gnulahd.nu/ver/los-cazadores-del-arca-perdida/" },
+      { "name": "Indiana Jones y el templo de la perdición", "url": "https://ww3.gnulahd.nu/ver/indiana-jones-y-el-templo-maldito/" },
+      { "name": "Indiana Jones y la última cruzada", "url": "https://ww3.gnulahd.nu/ver/indiana-jones-y-la-ultima-cruzada/" },
+      { "name": "Indiana Jones y el reino de la calavera de cristal", "url": "https://ww3.gnulahd.nu/ver/indiana-jones-y-el-reino-de-la-calavera-de-cristal/" },
+      { "name": "Indiana Jones y el dial del destino", "url": "https://ww3.gnulahd.nu/ver/indiana-jones-y-el-dial-del-destino/" }
+    ]
+  },
+  {
+    "title": "Rocky & Creed Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/rocky.jpg",
+    "description": "Saga de Rocky y Creed",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Acción",
+      "Deportes"
+    ],
+    "movies": [
+      { "name": "Rocky", "url": "https://ww3.gnulahd.nu/ver/rocky/" },
+      { "name": "Rocky II", "url": "https://ww3.gnulahd.nu/ver/rocky-ii/" },
+      { "name": "Rocky III", "url": "https://ww3.gnulahd.nu/ver/rocky-iii/" },
+      { "name": "Rocky IV", "url": "https://ww3.gnulahd.nu/ver/rocky-iv/" },
+      { "name": "Rocky V", "url": "https://ww3.gnulahd.nu/ver/rocky-v/" },
+      { "name": "Rocky Balboa", "url": "https://ww3.gnulahd.nu/ver/rocky-balboa/" },
+      { "name": "Creed", "url": "https://ww3.gnulahd.nu/ver/creed-la-leyenda-de-rocky/" },
+      { "name": "Creed II", "url": "https://ww3.gnulahd.nu/ver/creed-ii-la-leyenda-de-rocky/" },
+      { "name": "Creed III", "url": "https://ww3.gnulahd.nu/ver/creed-iii/" }
+    ]
+  },
+  {
+    "title": "Duro de Matar Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/duro.jpg",
+    "description": "Saga completa de Duro de Matar",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Acción"
+    ],
+    "movies": [
+      { "name": "Duro de matar", "url": "https://ww3.gnulahd.nu/ver/jungla-de-cristal/" },
+      { "name": "Duro de matar 2", "url": "https://ww3.gnulahd.nu/ver/la-jungla-2-alerta-roja/" },
+      { "name": "Duro de matar: La venganza", "url": "https://ww3.gnulahd.nu/ver/jungla-de-cristal-la-venganza/" },
+      { "name": "Duro de matar 4.0", "url": "https://ww3.gnulahd.nu/ver/duro-de-matar-4-0/" },
+      { "name": "Duro de matar: Un buen día para morir", "url": "https://ww3.gnulahd.nu/ver/la-jungla-un-buen-dia-para-morir/" }
+    ]
+  },
+  {
+    "title": "Mad Max Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/madmax.jpg",
+    "description": "Saga de Mad Max",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Acción",
+      "Ciencia Ficción"
+    ],
+    "movies": [
+      { "name": "Mad Max", "url": "https://ww3.gnulahd.nu/ver/mad-max-salvajes-de-la-autopista/" },
+      { "name": "Mad Max 2: El guerrero de la carretera", "url": "https://ww3.gnulahd.nu/ver/mad-max-2-el-guerrero-de-la-carretera/" },
+      { "name": "Mad Max 3: Más allá de la cúpula del trueno", "url": "" },
+      { "name": "Mad Max: Furia en el camino", "url": "https://ww3.gnulahd.nu/ver/mad-max-furia-en-la-carretera/" },
+      { "name": "Furiosa: De la saga Mad Max", "url": "https://ww3.gnulahd.nu/ver/furiosa-de-la-saga-mad-max/" }
+    ]
+  },
+  {
+    "title": "El Planeta de los Simios (Reboot) Collection",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/simios.jpg",
+    "description": "Nueva saga de El Planeta de los Simios",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Ciencia Ficción"
+    ],
+    "movies": [
+      { "name": "El planeta de los simios: (R)Evolución", "url": "https://ww3.gnulahd.nu/ver/el-origen-del-planeta-de-los-simios/" },
+      { "name": "El planeta de los simios: Confrontación", "url": "https://ww3.gnulahd.nu/ver/el-amanecer-del-planeta-de-los-simios/" },
+      { "name": "El planeta de los simios: La guerra", "url": "https://ww3.gnulahd.nu/ver/la-guerra-del-planeta-de-los-simios/" },
+      { "name": "El planeta de los simios: Nuevo reino", "url": "https://ww3.gnulahd.nu/ver/el-reino-del-planeta-de-los-simios/" }
+    ]
+  },
+  {
+    "title": "Los Juegos del Hambre",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/hambre.jpg",
+    "description": "Saga completa de Los Juegos del Hambre",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Ciencia Ficción",
+      "Aventura"
+    ],
+    "movies": [
+      { "name": "Los juegos del hambre", "url": "https://ww3.gnulahd.nu/ver/los-juegos-del-hambre/" },
+      { "name": "Los juegos del hambre: En llamas", "url": "https://ww3.gnulahd.nu/ver/los-juegos-del-hambre-en-llamas/" },
+      { "name": "Los juegos del hambre: Sinsajo - Parte 1", "url": "https://ww3.gnulahd.nu/ver/los-juegos-del-hambre-sinsajo-parte-1/" },
+      { "name": "Los juegos del hambre: Sinsajo - Parte 2", "url": "https://ww3.gnulahd.nu/ver/los-juegos-del-hambre-sinsajo-parte-2/" },
+      { "name": "Los juegos del hambre: La balada de los pájaros cantores y las serpientes", "url": "https://ww3.gnulahd.nu/ver/los-juegos-del-hambre-la-balada-de-pajaros-cantores-y-serpientes/" }
+    ]
+  },
+  {
+    "title": "Crepúsculo",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/twilight.jpg",
+    "description": "Saga completa de Crepúsculo",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Romance",
+      "Fantasía"
+    ],
+    "movies": [
+      { "name": "Crepúsculo", "url": "" },
+      { "name": "Luna nueva", "url": "https://ww3.gnulahd.nu/ver/la-saga-crepusculo-luna-nueva/" },
+      { "name": "Eclipse", "url": "https://ww3.gnulahd.nu/ver/la-saga-crepusculo-eclipse/" },
+      { "name": "Amanecer - Parte 1", "url": "https://ww3.gnulahd.nu/ver/la-saga-crepusculo-amanecer-parte-1/" },
+      { "name": "Amanecer - Parte 2", "url": "https://ww3.gnulahd.nu/ver/la-saga-crepusculo-amanecer-parte-2/" }
+    ]
+  },
+  {
+    "title": "Scream",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/scream.jpg",
+    "description": "Saga completa de Scream",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Terror"
+    ],
+    "movies": [
+      { "name": "Scream", "url": "https://ww3.gnulahd.nu/ver/scream/" },
+      { "name": "Scream 2", "url": "https://ww3.gnulahd.nu/ver/scream-2/" },
+      { "name": "Scream 3", "url": "https://ww3.gnulahd.nu/ver/scream-3/" },
+      { "name": "Scream 4", "url": "https://ww3.gnulahd.nu/ver/scream-4/" },
+      { "name": "Scream (2022)", "url": "https://ww3.gnulahd.nu/ver/scream-grita/" },
+      { "name": "Scream VI", "url": "https://ww3.gnulahd.nu/ver/scream-vi/" },
+	  { "name": "Scream VII", "url": "https://ww3.gnulahd.nu/ver/scream-7/" },
+    ]
+  },
+  {
+    "title": "Resident Evil",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/resident.jpg",
+    "description": "Saga de Resident Evil",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Terror",
+      "Acción"
+    ],
+    "movies": [
+      { "name": "Resident Evil: El huésped maldito", "url": "https://ww3.gnulahd.nu/ver/resident-evil/" },
+      { "name": "Resident Evil 2: Apocalipsis", "url": "https://ww3.gnulahd.nu/ver/resident-evil-2-apocalipsis/" },
+      { "name": "Resident Evil 3: La extinción", "url": "https://ww3.gnulahd.nu/ver/resident-evil-3-extincion/" },
+      { "name": "Resident Evil 4: La resurrección", "url": "https://ww3.gnulahd.nu/ver/resident-evil-4-ultratumba/" },
+      { "name": "Resident Evil 5: La venganza", "url": "https://ww3.gnulahd.nu/ver/resident-evil-venganza/" },
+      { "name": "Resident Evil: El capítulo final", "url": "https://ww3.gnulahd.nu/ver/resident-evil-el-capitulo-final/" },
+      { "name": "Resident Evil: Bienvenidos a Raccoon City", "url": "https://ww3.gnulahd.nu/wp-content/uploads/2025/06/eLvCk0GDz6CDqbzbCTO3gcAsVUA-200x300.webp" },
+      { "name": "Resident Evil: Noche cero", "url": "https://ww3.gnulahd.nu/ver/resident-evil-noche-cero/" }
+    ]
+  },
+  {
+    "title": "Jumanji",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/jumanji.jpg",
+    "description": "Saga de Jumanji",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Aventura",
+      "Comedia"
+    ],
+    "movies": [
+      { "name": "Jumanji", "url": "https://ww3.gnulahd.nu/ver/jumanji/" },
+      { "name": "Jumanji: Bienvenidos a la jungla", "url": "https://ww3.gnulahd.nu/ver/jumanji-bienvenidos-a-la-jungla/" },
+      { "name": "Jumanji: El siguiente nivel", "url": "https://ww3.gnulahd.nu/ver/jumanji-siguiente-nivel/" }
+    ]
+  },
+  {
+    "title": "Spider-Man (Otras versiones)",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/spiderman.jpg",
+    "description": "Versiones de Spider-Man fuera del MCU",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Superhéroes"
+    ],
+    "movies": [
+      { "name": "Spider-Man: El hombre araña", "url": "https://ww3.gnulahd.nu/ver/el-hombre-arana-2002/" },
+      { "name": "Spider-Man 2", "url": "https://ww3.gnulahd.nu/ver/el-hombre-arana-2/" },
+      { "name": "Spider-Man 3", "url": "https://ww3.gnulahd.nu/ver/spider-man-3/" },
+      { "name": "El sorprendente Hombre Araña", "url": "https://ww3.gnulahd.nu/ver/el-sorprendente-hombre-arana/" },
+      { "name": "El sorprendente Hombre Araña 2: La amenaza de Electro", "url": "https://ww3.gnulahd.nu/ver/the-amazing-spider-man-2-el-poder-de-electro/" },
+      { "name": "Spider-Man: Homecoming", "url": "https://ww3.gnulahd.nu/ver/spider-man-homecoming/" },
+      { "name": "Spider-Man: Far From Home", "url": "https://ww3.gnulahd.nu/ver/spider-man-lejos-de-casa/" },
+      { "name": "Spider-Man: No Way Home", "url": "https://ww3.gnulahd.nu/ver/spider-man-no-way-home/" },
+      { "name": "Spider-Man: Brand New Day", "url": "https://ww3.gnulahd.nu/ver/spider-man-un-nuevo-dia/" }
+    ]
+  },
+  {
+    "title": "Pixar: Los Increíbles, Monsters y Cars",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/pixar.jpg",
+    "description": "Sagas de Pixar",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Animación"
+    ],
+    "movies": [
+      { "name": "Los Increíbles", "url": "" },
+      { "name": "Los Increíbles 2", "url": "https://ww3.gnulahd.nu/ver/los-increibles-2/" },
+      { "name": "Monsters, Inc.", "url": "https://ww3.gnulahd.nu/ver/monstruos-s-a/" },
+      { "name": "Monsters University", "url": "https://ww3.gnulahd.nu/ver/monstruos-university/" },
+	  { "name": "Elementos", "url": "https://ww3.gnulahd.nu/ver/elemental/" },
+	  { "name": "UP", "url": "https://ww3.gnulahd.nu/ver/up/" },
+	  { "name": "Buscando a Nemo", "url": "https://ww3.gnulahd.nu/ver/buscando-a-nemo/" }
+    ]
+  },
+  {
+    "title": "Sonic",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/sonic.jpg",
+    "description": "Saga de Sonic: La película",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Animación",
+      "Aventura"
+    ],
+    "movies": [
+      { "name": "Sonic: La película", "url": "https://ww3.gnulahd.nu/ver/sonic-la-pelicula/" },
+      { "name": "Sonic 2: La película", "url": "https://ww3.gnulahd.nu/ver/sonic-2-la-pelicula/" },
+      { "name": "Sonic 3: La película", "url": "https://ww3.gnulahd.nu/ver/sonic-3-la-pelicula/" }
+    ]
+  },
+  {
+    "title": "Super Mario Bross",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/sonic.jpg",
+    "description": "Saga de Super Mario Bros: La película",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Animación",
+      "Aventura"
+    ],
+    "movies": [
+      { "name": "Super Mario Bros: La película", "url": "https://ww3.gnulahd.nu/ver/super-mario-bros-la-pelicula/" },
+      { "name": "Super Mario Galaxy: La película", "url": "https://ww3.gnulahd.nu/ver/super-mario-galaxy-la-pelicula/" }
+    ]
+  },
+  {
+    "title": "Los Cazafantasmas",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/cazafantasmas.jpg",
+    "description": "Saga de Los Cazafantasmas",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Comedia",
+      "Fantasía"
+    ],
+    "movies": [
+      { "name": "Los cazafantasmas", "url": "https://ww3.gnulahd.nu/ver/los-cazafantasmas/" },
+      { "name": "Los cazafantasmas 2", "url": "https://ww3.gnulahd.nu/ver/los-cazafantasmas-ii/" },
+      { "name": "Cazafantasmas: Más allá", "url": "https://ww3.gnulahd.nu/ver/cazafantasmas-mas-alla/" },
+      { "name": "Cazafantasmas: Imperio helado", "url": "https://ww3.gnulahd.nu/ver/cazafantasmas-imperio-helado/" }
+    ]
+  },
+  {
+    "title": "¿Qué pasó ayer?",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/quepaso.jpg",
+    "description": "Trilogía de ¿Qué pasó ayer?",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Comedia"
+    ],
+    "movies": [
+      { "name": "¿Qué pasó ayer?", "url": "https://ww3.gnulahd.nu/ver/resacon-en-las-vegas/" },
+      { "name": "¿Qué pasó ayer? Parte II", "url": "" },
+      { "name": "¿Qué pasó ayer? Parte III", "url": "" }
+    ]
+  },
+  {
+    "title": "Rambo",
+    "poster": "https://raw.githubusercontent.com/mobilelegendsbkrjd-oss/lat_cs_bkrjd/main/portadas/rambo.jpg",
+    "description": "Saga de Rambo",
+    "author": "bkrjd",
+    "tags": [
+      "Saga",
+      "Acción"
+    ],
+    "movies": [
+      { "name": "Rambo: Primera sangre", "url": "https://ww3.gnulahd.nu/ver/rambo/" },
+      { "name": "Rambo: Programado para matar", "url": "https://ww3.gnulahd.nu/ver/rambo-acorralado-parte-ii/" },
+      { "name": "Rambo III", "url": "https://ww3.gnulahd.nu/ver/rambo-iii/" },
+      { "name": "Rambo IV: Regreso al infierno", "url": "https://ww3.gnulahd.nu/ver/john-rambo/" },
+      { "name": "Rambo: Last Blood", "url": "https://ww3.gnulahd.nu/ver/rambo-last-blood/" }
+    ]
+  }
+]
